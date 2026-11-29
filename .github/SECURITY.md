@@ -1,6 +1,6 @@
 # 安全政策
 
-[English](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/.github/SECURITY.en.md)
+[English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.en.md)
 
 ## 报告范围
 

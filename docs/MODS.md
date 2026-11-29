@@ -1,6 +1,6 @@
 # 模组清单
 
-[English](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/docs/MODS.en.md)
+[English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.en.md)
 
 共 66 个模组，加载器为 Outlands 2026.11.27，版本取自 `mods-manifest.json` 与各 jar 元数据。
 

@@ -1,6 +1,6 @@
 # Tinkers' Nostalgia
 
-[中文](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/README.md)
+[中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/README.md)
 
 A Tinkers' Construct 2 expansion pack on Minecraft 1.12.2 with Outlands, backporting modern content and bundling Tinkers add-ons as Tinkers' Construct 3 is still slow to update. Aimed at players who want to stay on Tinkers' Construct 2 while experiencing modern blocks, mobs, villages and Nether content.  
 The pack replaces unmaintained or outdated mods with maintained branches and modern optimizations.
@@ -27,7 +27,7 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 Requires Minecraft 1.12.2 and Outlands 2026.11.28-4.  
 Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
 
-1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/craftsman-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 77 mods plus Mellow 3.5 by URL, and `client-overrides/` holds the configuration, scripts and resource pack; `TAIGARR` and `clearmybackground` are not included, see "Mods not bundled" below.
+1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 77 mods plus Mellow 3.5 by URL, and `client-overrides/` holds the configuration, scripts and resource pack; `TAIGARR` and `clearmybackground` are not included, see "Mods not bundled" below.
 2. Switch the instance to Outlands 2026.11.28-4 after import. An mrpack `dependencies` block can only declare `minecraft`, so Cleanroom is not installed automatically.
 3. Build manually: create a 1.12.2 Cleanroom instance, install every mod in `mods-list.txt`, then copy the directories under `overrides/` into the instance root.
 

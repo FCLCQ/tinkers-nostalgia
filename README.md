@@ -1,6 +1,6 @@
 # 工匠怀古 · Tinkers' Nostalgia
 
-[English](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/README.en.md)
+[English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/README.en.md)
 
 在 Minecraft 1.12.2 上体验高版本内容的 Outlands 整合包，匠魂怀古(匠魂2)作为玩法核心。适用于希望继续留在匠魂2、同时想体验高版本方块、生物、村庄与下界内容的玩家。  
 整合包使用维护的分支与新式优化，代替停止维护或已经过时的模组。
@@ -26,7 +26,7 @@
 需要 Minecraft 1.12.2 与 Outlands 2026.11.28-4。  
 可用启动器见 [LAUNCHERS.md](docs/LAUNCHERS.md)。
 
-1. 从 [Releases](https://github.com/FCLCQ/craftsman-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 列出 77 个模组与 Mellow 3.5 的下载地址，`client-overrides/` 内含配置、脚本与资源包；`TAIGARR`、`clearmybackground` 不在包内，见下文「不随包分发的模组」。
+1. 从 [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 列出 77 个模组与 Mellow 3.5 的下载地址，`client-overrides/` 内含配置、脚本与资源包；`TAIGARR`、`clearmybackground` 不在包内，见下文「不随包分发的模组」。
 2. 导入后把实例版本切到 Outlands 2026.11.28-4。mrpack 的 `dependencies` 只能声明 `minecraft`，不会自动安装 Outlands。
 3. 手动搭建：新建 1.12.2 Outlands 实例，按 `mods-list.txt` 安装模组，把 `overrides/` 下的目录复制到实例根目录。
 

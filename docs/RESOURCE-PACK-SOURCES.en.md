@@ -1,6 +1,6 @@
 # Resource pack sources and licensing
 
-[中文](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/docs/RESOURCE-PACK-SOURCES.md)
+[中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/RESOURCE-PACK-SOURCES.md)
 
 The distribution ships `CNFullTextures-CC.zip`, a redistributable build that bundles `LICENSES/MIT.txt` and `LICENSES/CC-BY-SA-4.0.txt`; its `pack.mcmeta` describes it as "工匠怀古全覆盖材质(可分发)".
 

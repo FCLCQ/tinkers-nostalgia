@@ -1,6 +1,6 @@
 # Contributing
 
-[中文](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/CONTRIBUTING.md)
+[中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md)
 
 ## What to submit
 

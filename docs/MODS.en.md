@@ -1,6 +1,6 @@
 # Mod list
 
-[中文](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/docs/MODS.md)
+[中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.md)
 
 66 mods on Outlands 2026.11.27; versions come from `mods-manifest.json` and each jar.
 

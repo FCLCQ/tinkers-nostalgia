@@ -247,7 +247,7 @@ def main():
     parser.add_argument("--asset", help="输出文件名，默认 TinkersNostalgia-<版本>.mrpack")
     parser.add_argument("--with-offline", action="store_true",
                         help="把没有下载来源的模组嵌入 client-overrides/mods/，默认不打包")
-    parser.add_argument("--name", default="craftsman-nostalgia", help="zip 格式的包名前缀")
+    parser.add_argument("--name", default="tinkers-nostalgia", help="zip 格式的包名前缀")
     parser.add_argument("--version", default="26.11.28", help="版本号")
     args = parser.parse_args()
 
