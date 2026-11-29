@@ -3,7 +3,7 @@
     "enableAutoRefill": true,
     "refillDmgThreshold": 1,
     "enableHotbarSwap": true,
-    "sortSound": "soundphysics:gui_clicks",
+    "sortSound": "minecraft:ui.button.click",
     "buttonColor": "#FFFFFFFF",
     "buttonEnabled": true,
     "enableHotbarSorting": false,

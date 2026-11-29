@@ -180,7 +180,7 @@ def build_mrpack(args, manifest, sources):
 
     os.makedirs(args.out, exist_ok=True)
     # GitHub Releases 附件名只接受 ASCII，内部 name 保留中文与方括号。
-    pack_name = args.asset or f"CraftsmanNostalgia-{args.version}.mrpack"
+    pack_name = args.asset or f"TinkersNostalgia-{args.version}.mrpack"
     pack_path = os.path.join(args.out, pack_name)
     with zipfile.ZipFile(pack_path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         add_bytes(zf, "modrinth.index.json", (json.dumps(index, ensure_ascii=False, indent=2) + "\n").encode())
@@ -244,7 +244,7 @@ def main():
     parser.add_argument("--mods", help="实例的 mods 目录，用于嵌入没有下载来源的模组")
     parser.add_argument("--out", default="dist", help="输出目录")
     parser.add_argument("--format", choices=("mrpack", "zip"), default="mrpack", help="输出格式")
-    parser.add_argument("--asset", help="输出文件名，默认 CraftsmanNostalgia-<版本>.mrpack")
+    parser.add_argument("--asset", help="输出文件名，默认 TinkersNostalgia-<版本>.mrpack")
     parser.add_argument("--with-offline", action="store_true",
                         help="把没有下载来源的模组嵌入 client-overrides/mods/，默认不打包")
     parser.add_argument("--name", default="craftsman-nostalgia", help="zip 格式的包名前缀")
