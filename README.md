@@ -1,4 +1,4 @@
-# 工匠怀古 · Tinkers' Nostalgia
+# 工匠怀古
 
 [English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/README.en.md)
 
