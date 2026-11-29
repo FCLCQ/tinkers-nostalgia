@@ -1,8 +1,8 @@
-# Craftsman Nostalgia
+# Tinkers' Nostalgia
 
 [中文](https://github.com/FCLCQ/craftsman-nostalgia/blob/main/README.md)
 
-A Minecraft 1.12.2 Outlands modpack for experiencing high-version content, with Tinkers' Antique (Tinkers' Construct 2) as the core gameplay. Aimed at players who want to stay on Tinkers' Construct 2 while experiencing modern blocks, mobs, villages and Nether content.  
+A Tinkers' Construct 2 expansion pack on Minecraft 1.12.2 with Outlands, backporting modern content and bundling Tinkers add-ons as Tinkers' Construct 3 is still slow to update. Aimed at players who want to stay on Tinkers' Construct 2 while experiencing modern blocks, mobs, villages and Nether content.  
 The pack replaces unmaintained or outdated mods with maintained branches and modern optimizations.
 
 ## Mod list
