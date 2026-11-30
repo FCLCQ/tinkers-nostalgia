@@ -2,7 +2,7 @@
 
 [English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.en.md)
 
-共 66 个模组，加载器为 Outlands 2026.11.27，版本取自 `mods-manifest.json` 与各 jar 元数据。
+共 66 个模组，加载器为 Outlands 2026.11.28-4，版本取自 `mods-manifest.json` 与各 jar 元数据。
 
 ## 加载器与前置库
 

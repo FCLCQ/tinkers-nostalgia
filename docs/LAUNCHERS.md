@@ -2,7 +2,7 @@
 
 [English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.en.md)
 
-整合包使用自定义版本 JSON 与 Cleanroom 0.6.13，运行需要 Java 25 与 LWJGL3。启动器必须支持导入带 `libraries` 与 `mainClass` 的自定义版本、能够指定 Java 25 路径，并且可以关闭游戏文件完整性校验。
+整合包使用自定义版本 JSON 与 Outlands 2026.11.28-4（Foundation 1.1.4），运行需要 Java 25 与 LWJGL3。启动器必须支持导入带 `libraries` 与 `mainClass` 的自定义版本、能够指定 Java 25 路径，并且可以关闭游戏文件完整性校验。
 
 | 启动器 | 支持情况 | 说明 |
 |---|---|---|
@@ -14,7 +14,7 @@
 | MultiMC | 支持 | 与 Prism 同源，导入方式一致，需手动安装 Java 25 |
 | Modrinth App | 不支持 | 只支持 Forge、Fabric、NeoForge、Quilt 的标准安装 |
 | CurseForge App | 不支持 | 同上，无法识别自定义加载器 |
-| 官方启动器 | 不支持 | 无法加载自定义主类与 Cleanroom 库 |
+| 官方启动器 | 不支持 | 无法加载自定义主类与 Outlands 库 |
 | PojavLauncher | 未验证 | 支持自定义版本与 Java 运行环境 |
 
 手机端推荐 FCL，ZalithLauncher 2 同样可用；

@@ -11,14 +11,13 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 
 ## Repository layout
 
-- `overrides/config/` mod configuration, limited to the 50 files the pack changes; defaults generated at first launch are not stored
+- `overrides/config/` mod configuration, 173 files taken from the instance (`splash.properties`, `shaders.properties` and `*.dat` caches excepted)
 - `overrides/groovy/` GroovyScript scripts
-- `overrides/resourcepacks/CraftsmanNostalgia.zip` legacy merged pack; the instance currently uses `CNFullTextures.zip`, which is not tracked
-- `overrides/resourcepacks/CNFullTextures-CC.zip` distributable merged pack; sources and licenses are in `CREDITS.txt` and `LICENSES/` inside the pack
+- `overrides/resourcepacks/CNFullTextures-CC.zip` distributable merged pack; sources and licenses are in `CREDITS.txt` and `LICENSES/` inside the pack. The instance itself runs the untracked full pack `TNFulltextures.zip`
 - `mods-list.txt`, `mods-manifest.json` mod list and hashes
-- `pack-sources.json` download URLs and hashes for mods and the shader pack
+- `pack-sources.json` download URLs and hashes for the mods
 - `tools/build_pack.py` packaging script
-- The shader pack is referenced by URL and hash in `pack-sources.json` rather than stored here; see [NOTICE.en.md](NOTICE.en.md) for the Mellow 3.5 source
+- The shader pack ships with neither the repository nor the archive; see [NOTICE.en.md](NOTICE.en.md) for the Mellow 3.5 source and SHA-1, license text in `docs/licenses/Mellow-MIT.txt`
 - Migration board from Cleanroom to Outlands:  
   [Cleanroom to Outlands](https://github.com/users/FCLCQ/projects/1)
 
@@ -27,9 +26,9 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 Requires Minecraft 1.12.2 and Outlands 2026.11.28-4.  
 Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
 
-1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 77 mods plus Mellow 3.5 by URL, and `client-overrides/` holds the configuration, scripts and resource pack; `TAIGARR` and `clearmybackground` are not included, see "Mods not bundled" below.
-2. Switch the instance to Outlands 2026.11.28-4 after import. An mrpack `dependencies` block can only declare `minecraft`, so Cleanroom is not installed automatically.
-3. Build manually: create a 1.12.2 Cleanroom instance, install every mod in `mods-list.txt`, then copy the directories under `overrides/` into the instance root.
+1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 60 mods by URL and hash; the remaining 6 mods without a public download page are embedded under `client-overrides/mods/`, 66 in total. `client-overrides/` also holds the configuration, scripts and resource pack, and `LICENSE` plus both third-party notices sit at its root.
+2. Switch the instance to Outlands 2026.11.28-4 after import. An mrpack `dependencies` block can only declare `minecraft`, so Outlands is not installed automatically.
+3. Build manually: create a 1.12.2 Outlands 2026.11.28-4 instance, install every mod in `mods-list.txt`, then copy the directories under `overrides/` into the instance root.
 
 ## Local packaging
 
@@ -37,16 +36,20 @@ Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
 python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 26.11.28
 ```
 
-Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the launcher export; the internal name stays `[CRL]工匠怀古` while the file name is ASCII so it can be attached to a Release. Mods and the shader pack go into `files` in `modrinth.index.json`, with URLs and hashes from `pack-sources.json`; mods missing from that file are left out by default; add `--with-offline` to verify them against the manifest SHA-1 in the `--mods` directory and embed them under `client-overrides/mods/`. Configuration, scripts and resource packs come from git-tracked files only, so `splash.properties`, `shaders.properties`, `cleanroom_load_timings.dat` and `*.dat` caches stay out of the archive. Add `--format zip` for a plain archive. The archive places `LICENSE`, both language versions of the third-party notice and the license texts from `docs/licenses/` in the instance root and under `licenses/`.
+Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the launcher export; the internal name stays `[OTL]工匠怀古` while the file name is ASCII so it can be attached to a Release. Mods and the shader pack go into `files` in `modrinth.index.json`, with URLs and hashes from `pack-sources.json`; mods missing from that file are left out by default; add `--with-offline` to verify them against the manifest SHA-1 in the `--mods` directory and embed them under `client-overrides/mods/`. Configuration, scripts and resource packs come from git-tracked files only, so `splash.properties`, `shaders.properties`, `outlands_load_timings.dat` and `*.dat` caches stay out of the archive. Add `--format zip` for a plain archive. The archive places `LICENSE`, both language versions of the third-party notice and the license texts from `docs/licenses/` in the instance root and under `licenses/`.
 
-## Mods not bundled
+## Mods embedded in the archive
 
-The following mods have no CurseForge or Modrinth project page. Obtain them separately.
+The following mods have no directly downloadable CurseForge or Modrinth version. The build embeds them under `client-overrides/mods/` with `--with-offline` after checking them against the SHA-1 values in `mods-manifest.json`. All of their licenses permit redistribution; the license texts ship under `licenses/` in the archive.
 
-| Mod | Role |
-|---|---|
-| TAIGARR | Tinkers alloying addon |
-| clearmybackground | Clear GUI background |
+| Mod | Role | License |
+|---|---|---|
+| Dynamic Surroundings (Outlands rebuild) | Ambient sound | MIT |
+| OreLib (Outlands fix) | Library | MIT |
+| Clear My Background | Clear GUI background | MIT |
+| TAIGARR | Tinkers alloying addon | GPL-3.0 |
+| Key Binding API shim | Key binding library, made for this pack | MIT |
+| Tinkers' Evolution fix | Tinkers' Evolution, patched for Outlands and Java 25 | MIT variant |
 
 ## Compatibility
 

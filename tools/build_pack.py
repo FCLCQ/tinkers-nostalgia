@@ -23,7 +23,7 @@ OVERRIDES = os.path.join(ROOT, "overrides")
 PACK_DIRS = ("config", "groovy", "resourcepacks", "shaderpacks")
 
 # 首次启动自动重建的文件，不进入分发包。
-EXCLUDED_NAMES = {"splash.properties", "shaders.properties", "cleanroom_load_timings.dat"}
+EXCLUDED_NAMES = {"splash.properties", "shaders.properties", "outlands_load_timings.dat"}
 EXCLUDED_SUFFIXES = (".dat",)
 
 
@@ -172,7 +172,7 @@ def build_mrpack(args, manifest, sources):
         "formatVersion": 1,
         "game": "minecraft",
         "versionId": args.version,
-        "name": sources.get("name", "[CRL]工匠怀古"),
+        "name": sources.get("name", "[OTL]工匠怀古"),
         "summary": sources.get("summary", ""),
         "dependencies": _pack_dependencies(manifest, sources),
         "files": source_files,

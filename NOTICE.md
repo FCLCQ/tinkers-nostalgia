@@ -2,7 +2,7 @@
 
 [English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.en.md)
 
-`overrides/resourcepacks/CNFullTextures-CC.zip` 是实例当前使用的可分发合并包，同样以 CC BY-SA 4.0 分发。包内 `CREDITS.txt` 列出署名，`LICENSES/MIT.txt` 与 `LICENSES/CC-BY-SA-4.0.txt` 为许可原文与再分发要求。来源为 Backport Everything 1.12-1.12.2 v1.8（CC BY-SA 4.0）与 ModernityExtra 的 main、addition、fix 子包（MIT），未包含 Modernity、ModernityExtra 的 adjunct 子包与 FFD 附加包。
+`overrides/resourcepacks/CNFullTextures-CC.zip` 是分发包携带的可分发合并包，同样以 CC BY-SA 4.0 分发；实例本身使用不入库的全量包 `TNFulltextures.zip`。包内 `CREDITS.txt` 列出署名，`LICENSES/MIT.txt` 与 `LICENSES/CC-BY-SA-4.0.txt` 为许可原文与再分发要求。来源为 Backport Everything 1.12-1.12.2 v1.8（CC BY-SA 4.0）与 ModernityExtra 的 main、addition、fix 子包（MIT），未包含 Modernity、ModernityExtra 的 adjunct 子包与 FFD 附加包。
 
 
 ## 包含来源
@@ -48,4 +48,4 @@ Clear My Background 与 TAIGARR 的许可见 `docs/licenses/ClearMyBackground-MI
 |---|---|---|
 | Mellow 3.5 | https://modrinth.com/shader/BUxf36AP | MIT |
 
-Mellow 3.5 不随仓库分发，导出整合包时由启动器从实例的 `shaderpacks/` 一并打包；SHA-1 `9c309a5170ae555990cf2adfde71c7ac755f560c` 对应该版本，许可为 MIT，原文见 `docs/licenses/Mellow-MIT.txt`。默认不启用光影，在视频设置的着色器页面选择后生效；模组侧由 Actinium 提供着色器管线。
+Mellow 3.5 不随仓库与分发包提供，请从上面的地址自行下载后放入 `shaderpacks/`；SHA-1 `9c309a5170ae555990cf2adfde71c7ac755f560c` 对应该版本，许可为 MIT，原文见 `docs/licenses/Mellow-MIT.txt`。默认不启用光影，在视频设置的着色器页面选择后生效；模组侧由 Actinium 提供着色器管线。

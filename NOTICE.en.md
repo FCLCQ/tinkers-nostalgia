@@ -2,7 +2,7 @@
 
 [中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.md)
 
-`overrides/resourcepacks/CNFullTextures-CC.zip` is the distributable merged pack currently used by the instance, released under CC BY-SA 4.0. Its `CREDITS.txt` lists attribution, and `LICENSES/MIT.txt` plus `LICENSES/CC-BY-SA-4.0.txt` carry the license texts and redistribution terms. Sources are Backport Everything 1.12-1.12.2 v1.8 (CC BY-SA 4.0) and the main, addition and fix subpacks of ModernityExtra (MIT); Modernity, the ModernityExtra adjunct subpack and the FFD add-on pack are not included.
+`overrides/resourcepacks/CNFullTextures-CC.zip` is the distributable merged pack shipped with the archive, released under CC BY-SA 4.0; the instance itself runs the untracked full pack `TNFulltextures.zip`. Its `CREDITS.txt` lists attribution, and `LICENSES/MIT.txt` plus `LICENSES/CC-BY-SA-4.0.txt` carry the license texts and redistribution terms. Sources are Backport Everything 1.12-1.12.2 v1.8 (CC BY-SA 4.0) and the main, addition and fix subpacks of ModernityExtra (MIT); Modernity, the ModernityExtra adjunct subpack and the FFD add-on pack are not included.
 
 
 `assets/futuremc/textures/block/netherite_block.png` is a compatibility texture for `ironchest-netherite`, taken from the same asset in Farmer's Future Delight; it is used only where that mod references `futuremc:block/netherite_block`.
@@ -34,7 +34,7 @@ Modernity-f3 3.10.3 is licensed LGPL-3.0-only, which is incompatible with the pa
 |---|---|---|
 | Mellow 3.5 | https://modrinth.com/shader/BUxf36AP | MIT |
 
-Mellow 3.5 is not distributed in the repository; the launcher export includes it from the instance's `shaderpacks/`. SHA-1 `9c309a5170ae555990cf2adfde71c7ac755f560c` identifies that release; it is MIT-licensed, with the license text in `docs/licenses/Mellow-MIT.txt`. It is disabled by default; select it on the shaders page in video settings to enable it. Actinium provides the shader pipeline on the mod side.
+Mellow 3.5 ships with neither the repository nor the archive; download it from the address above and place it in `shaderpacks/`. SHA-1 `9c309a5170ae555990cf2adfde71c7ac755f560c` identifies that release; it is MIT-licensed, with the license text in `docs/licenses/Mellow-MIT.txt`. It is disabled by default; select it on the shaders page in video settings to enable it. Actinium provides the shader pipeline on the mod side.
 
 ## Mods embedded in the pack
 

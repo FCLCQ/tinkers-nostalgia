@@ -2,7 +2,7 @@
 
 [中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.md)
 
-The pack uses a custom version JSON with Cleanroom 0.6.13 and requires Java 25 and LWJGL3. A launcher must support importing a custom version with `libraries` and `mainClass`, selecting a Java 25 path, and disabling game file integrity checks.
+The pack uses a custom version JSON with Outlands 2026.11.28-4 (Foundation 1.1.4) and requires Java 25 and LWJGL3. A launcher must support importing a custom version with `libraries` and `mainClass`, selecting a Java 25 path, and disabling game file integrity checks.
 
 | Launcher | Support | Notes |
 |---|---|---|
@@ -14,7 +14,7 @@ The pack uses a custom version JSON with Cleanroom 0.6.13 and requires Java 25 a
 | MultiMC | Supported | Same as Prism; Java 25 must be installed manually |
 | Modrinth App | Not supported | Only installs standard Forge, Fabric, NeoForge and Quilt setups |
 | CurseForge App | Not supported | Same limitation; custom loaders are not recognised |
-| Official launcher | Not supported | Cannot load custom main classes or Cleanroom libraries |
+| Official launcher | Not supported | Cannot load custom main classes or Outlands libraries |
 | PojavLauncher | Untested | Supports custom versions and Java runtimes |
 
 On Android, FCL is recommended and ZalithLauncher 2 also works;
