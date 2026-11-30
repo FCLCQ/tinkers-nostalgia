@@ -36,7 +36,7 @@ SHA-256 `附件 sha256`
 
 预发布转为正式版（Latest）需要同时满足两条：
 
-- 基线是 Outlands 当天最后一版。Outlands 按日期命名，当天后续构建依次加 `-2`、`-3`、`-4` 后缀，因此必须等该日期结束后，核对 nexus 的 `<release>` 确认当天没有再发新构建。核对命令：`curl -sS https://nexus.jsdu.cn/repository/top/outlands/outlands/maven-metadata.xml`。
+- 对应日期的 Outlands 已经用上，且是那一天的最后一版。`26.11.29` 必须以 `2026.11.29` 的最后一个构建为基线；Outlands 还没发布该日期的构建、或者还没有切换过去时，版本一直标预发布。当天是否已出最后一版，用 nexus 的 `<release>` 确认：`curl -sS https://nexus.jsdu.cn/repository/top/outlands/outlands/maven-metadata.xml`。
 - 在该 Outlands 版本上实测通过：进入世界、模组全部加载、匠魂与资源包内容正常、日志无报错。
 
 任一条件不满足时保持预发布。
