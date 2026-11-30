@@ -39,7 +39,7 @@ A pre-release becomes Latest only when both conditions hold:
 - An Outlands build matching the pack's date is in use, and it is the last build of that day. `26.11.29` requires `2026.11.29`'s final build as its baseline; while Outlands has not published a build for that date, or the pack has not moved onto it, the version stays a pre-release. Check `<release>` in `https://nexus.jsdu.cn/repository/top/outlands/outlands/maven-metadata.xml` to see whether the last build of that day exists.
 - The pack was tested on that Outlands build: the world loads, every mod loads, Tinkers' and resource pack content behave, and the log is free of errors.
 
-Keep the release as a pre-release until both hold.
+Keep the release as a pre-release until both hold. Checking Outlands builds and upgrading the instance baseline is done by the maintainer, not automatically by the agent.
 
 ## Not accepted
 
