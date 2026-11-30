@@ -16,6 +16,22 @@
 2. In the pull request, list the changed files and how they were verified in game.
 3. When mods are added or removed, update `mods-list.txt`, `mods-manifest.json`, `pack-sources.json` and `docs/MODS.md` together.
 
+## Releases
+
+Ship any change as a pre-release first. The body keeps only the change list and the checksum:
+
+````markdown
+## 变更
+
+- What changed, why, and which mod or file it touches
+
+## 校验
+
+SHA-256 `sha256 of the attachment`
+````
+
+When more changes land in the same version that day, append an entry, re-upload the attachment and update the checksum to the new file. At the end of the day, promote the release from pre-release to Latest. Installation steps, the mod list and known limitations live in README and `docs/`, so they stay out of the release body.
+
 ## Not accepted
 
 - Bulk formatting that only changes wording
