@@ -38,11 +38,6 @@ python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 2
 
 Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the launcher export; the internal name stays `[OTL]工匠怀古` while the file name is ASCII so it can be attached to a Release. Mods and the shader pack go into `files` in `modrinth.index.json`, with URLs and hashes from `pack-sources.json`; mods missing from that file are left out by default; add `--with-offline` to verify them against the manifest SHA-1 in the `--mods` directory and embed them under `client-overrides/mods/`. Configuration, scripts and resource packs come from git-tracked files only, so `splash.properties`, `shaders.properties`, `outlands_load_timings.dat` and `*.dat` caches stay out of the archive. Add `--format zip` for a plain archive. The `licenses/` directory in the archive comes from `docs/licenses/`.
 
-## Compatibility
-
-Fugue 0.24.4, Pulsar 0.6.2, Celeritas Extra 0.9.3  
-cause a startup crash when updated; keep the current versions.
-
 ## Scripts
 
 `overrides/groovy/` is split into `preInit/`, `init/` and `postInit/`. Run `/gs check`, then `Ctrl + R` or `/gs reload` for a hot reload; material registration in `init/` cannot be reloaded and requires a client restart.

@@ -37,11 +37,6 @@ python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 2
 
 生成 `dist/TinkersNostalgia-<版本>.mrpack`，结构与启动器导出的包一致；包内名称是 `[OTL]工匠怀古`，文件名用 ASCII 以便作为 Releases 附件。模组与光影写进 `modrinth.index.json` 的 `files`，下载地址与哈希取自 `pack-sources.json`；该文件没有覆盖的模组默认不进入分发包，需要时加 `--with-offline`，脚本会从 `--mods` 指向的实例目录按 `mods-manifest.json` 的 SHA-1 校验后嵌入 `client-overrides/mods/`。配置、脚本与资源包只取 git 跟踪的文件，`splash.properties`、`shaders.properties`、`outlands_load_timings.dat` 与 `*.dat` 缓存不进入分发包。需要整体 zip 时加 `--format zip`。分发包的 `licenses/` 取自 `docs/licenses/`。
 
-## 兼容性
-
-Fugue 0.24.4、Pulsar 0.6.2、Celeritas Extra 0.9.3  
-更新后会导致启动崩溃，保持当前版本。
-
 ## 脚本
 
 `overrides/groovy/` 按 `preInit/`、`init/`、`postInit/` 分阶段。改完先 `/gs check`，再用 `Ctrl + R` 或 `/gs reload` 热重载；`init/` 里的材料注册无法热重载，需要重启客户端。
