@@ -16,18 +16,18 @@
   {
    "file": "AntiqueArmory-1.12.2-1.3.0.jar",
    "size": 840493,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "conarm",
+   "version": "1.3.0",
+   "title": "Antique Armory",
    "sha1": "96e8b8adb8a29cc35632050e6ed6321bf676092b",
    "sha256": "22100e6540197e4038a17aecbddb09510a57245b8b56c0b71eeb2345a0dfb0da"
   },
   {
    "file": "AppleCore-mc1.12.2-3.4.0.jar",
    "size": 89615,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "applecore",
+   "version": "3.4.0",
+   "title": "AppleCore",
    "sha1": "a6a57a76936a559088e9282aacde6f761d7e0b39",
    "sha256": "9e4980728afb5941bdd67c435d2fddf260d88685563343f32d009bae01b64962"
   },
@@ -88,9 +88,9 @@
   {
    "file": "InventoryHUD-1.12.2.forge-3.4.4.jar",
    "size": 217960,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "inventoryhud",
+   "version": "3.4.4",
+   "title": "Inventory HUD+",
    "sha1": "b2ce2d6fdb0842139b892b27af08b3aaec7f2d19",
    "sha256": "981d33046ab0ca5f27b156070c3077e35a11ccc9bad5452bfc3a43a6076f7357"
   },
@@ -106,9 +106,9 @@
   {
    "file": "Jade-0.1.0.jar",
    "size": 28775,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "jade",
+   "version": "0.1.0",
+   "title": "Jade",
    "sha1": "6876a7399c604169d7acb06d441743eaac5dd615",
    "sha256": "53076b9523f5fd450b8bbadde776546c00565880e3e4ac01f3d01a6471b00b0c"
   },
@@ -160,9 +160,9 @@
   {
    "file": "SimpleSmelteryAccelerator-1.0.1.jar",
    "size": 20379,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "simplesmelteryaccelerator",
+   "version": "1.0.1",
+   "title": "Simple Smeltery Accelerator",
    "sha1": "e406174a3546d361d405390efe5959b49d1853d1",
    "sha256": "fff8b84bfeb0c50eab6deaf5feebcfc699b0adf2ead94e91ef4ddf093a155724"
   },
@@ -322,9 +322,9 @@
   {
    "file": "datarium-0.6.1.jar",
    "size": 1137614,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "datarium",
+   "version": "0.6.1",
+   "title": "Datarium",
    "sha1": "6a4d39f2b641713ccaa91e7f55a05f6872302130",
    "sha256": "09a5699c49d731a278564c808ac4c839593341554e3e1f88b0894641fdd8f6d6"
   },
@@ -385,9 +385,9 @@
   {
    "file": "ironchest-netherite-1.12.2-1.0.2.jar",
    "size": 1326586,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "ironchest",
+   "version": "1.0.2",
+   "title": "Iron Chest",
    "sha1": "5a0a523ce7357d8a320f6edeb89228218cf06bb8",
    "sha256": "de08013983401710f2d1fdf86ec2a9b2963c0b17e5f557454c513a55dd77512a"
   },
@@ -403,18 +403,18 @@
   {
    "file": "jei_area_fixer-2.4.0.jar",
    "size": 116549,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "jei_area_fixer",
+   "version": "2.4.0",
+   "title": "JEI Area Fixer",
    "sha1": "f2f8048c5601113ce6c03685c252698139ad8f40",
    "sha256": "4a0a4cad191c5c05c2ac285eb5a370ab8606569ed3cdac8da5cdd46b75aca570"
   },
   {
    "file": "justenoughmagiculture-1.12.2-1.2.2.jar",
    "size": 537618,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "justenoughmagiculture",
+   "version": "1.12.2-1.2.2",
+   "title": "Just Enough Magiculture",
    "sha1": "f723a3e0a26881fadfab81aab6a71746f2cbea53",
    "sha256": "b1477c2ff5867fbd4ee97c0a5f387cc628155c03155722fca0b9068d3d5819a0"
   },
@@ -439,9 +439,9 @@
   {
    "file": "minieffects-2.3.2.jar",
    "size": 27102,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "minieffects",
+   "version": "2.3.2",
+   "title": "Mini Effects - Legacy Extended Life",
    "sha1": "79753fa4c57cc96466fa56d47c00de8a3de2c146",
    "sha256": "d5b11e1fd8cfc3ad9b54e9773f37a41060f5b8e98e12139bb7d97876b21a2fbe"
   },
@@ -520,9 +520,9 @@
   {
    "file": "rgbchat-2.1.jar",
    "size": 31371,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "rgbchat",
+   "version": "2.1",
+   "title": "RGB Chat",
    "sha1": "23539f2c5f2868696bccb723990767a5018426db",
    "sha256": "8362c800132d31bf6ab526e91f89ef2828be70a9c09559dc37141cecc0b7eaf5"
   },
@@ -565,9 +565,9 @@
   {
    "file": "twilight-sparks-delight-1.1.0.jar",
    "size": 824809,
-   "modid": "",
-   "version": "",
-   "title": "",
+   "modid": "twilight_spark_delight",
+   "version": "1.1.0",
+   "title": "Twilight Spark's Delight",
    "sha1": "89dcf08dcd16a6e5b1e1c9954a22ad352a8857f9",
    "sha256": "e99b1319aea8b84a4d4e6622434da6adfc35b7f781df5f9c7efebb64087e398d"
   },

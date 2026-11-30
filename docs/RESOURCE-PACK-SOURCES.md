@@ -6,7 +6,9 @@
 
 ## 内容构成
 
-资源包共 3642 个条目，覆盖 `minecraft`、`tconstruct`、`botania`、`twilightforest`、`taiga`、`conarm` 等命名空间的贴图与模型。素材来自 ModernityExtra（MIT）与 Backport Everything（CC BY-SA 4.0），按来源文件保持原样，未做改写。声音与语言文件不纳入，由各模组自带资源与 1.12.2 原版提供。
+资源包共 3599 个条目：3594 条素材分布在 37 个命名空间（主要是 `minecraft`、`botania`、`tconstruct`、`taiga`、`ironchest`、`twilightforest`、`conarm`），另有 `pack.mcmeta`、`pack.png`、`CREDITS.txt` 与两份许可原文。素材按来源文件保持原样，未做改写。
+
+逐条按路径对账：Backport Everything 1.12-1.12.2 v1.8（CC BY-SA 4.0）2060 条，ModernityExtra 的 main、addition、fix 子包（MIT）1490 条，其余 44 条为本包自制（35 份 `zh_cn.lang` 汉化补充与 9 张 ironchest 贴图）。声音文件不纳入；语言文件只收汉化补充，来源资源包自带的其他语言不收录。
 
 `assets/tconstruct/textures/items/`、`assets/botania/textures|models|blockstates/` 等会与当前 Tinkers' Antique 2.13.0.x 生成贴图、Botania 贴图域冲突的覆盖不包含在此包内。
 

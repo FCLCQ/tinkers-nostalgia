@@ -6,7 +6,9 @@ The distribution ships `CNFullTextures-CC.zip`, a redistributable build that bun
 
 ## Contents
 
-The pack has 3642 entries covering textures and models for `minecraft`, `tconstruct`, `botania`, `twilightforest`, `taiga`, `conarm` and related namespaces. Assets come from ModernityExtra (MIT) and Backport Everything (CC BY-SA 4.0) and are included as-is. Sounds and language files are provided by the mods and vanilla 1.12.2 instead.
+The pack has 3599 entries: 3594 assets across 37 namespaces (mainly `minecraft`, `botania`, `tconstruct`, `taiga`, `ironchest`, `twilightforest`, `conarm`), plus `pack.mcmeta`, `pack.png`, `CREDITS.txt` and the two license texts. Assets are included as-is from their sources.
+
+Reconciled path by path: 2060 entries come from Backport Everything 1.12-1.12.2 v1.8 (CC BY-SA 4.0), 1490 from the main, addition and fix subpacks of ModernityExtra (MIT), and the remaining 44 were made for this pack (35 `zh_cn.lang` Chinese translations and 9 ironchest textures). Sound files are not included; of the language files only the Chinese translations are kept, other languages shipped by the source packs are not.
 
 Overrides that conflict with Tinkers' Antique 2.13.0.x generated part textures or with Botania's texture domain, such as `assets/tconstruct/textures/items/` and `assets/botania/textures|models|blockstates/`, are excluded.
 

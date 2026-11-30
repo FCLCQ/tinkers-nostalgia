@@ -9,8 +9,11 @@
 
 | 资源包 | 作者 | 许可 | 条目 |
 |---|---|---|---|
-| ModernityExtra | RuiXuqi | MIT | 755 |
-| Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 | 1082 |
+| Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 | 2060 |
+| ModernityExtra（main、addition、fix 子包） | RuiXuqi | MIT | 1490 |
+| 本包自制：35 份汉化补充与 9 张 ironchest 贴图 | — | 随本包 | 44 |
+
+按路径逐条对账，包内 3594 条素材全部有归属，没有来源不明的条目。不再随包的模组（AtlasLib、Celeritas Dynamic Lights、Loliasm、WanionLib）遗留的汉化条目已剔除。
 
 MIT 素材保留原始许可；CC BY-SA 4.0 素材再分发时需要署名并以相同方式共享。许可证原文存放在 `docs/licenses/`：`ModernityExtra-MIT.txt`、`Backport-Everything-CC-BY-SA-4.0.txt`。Backport Everything 的部分素材来自 Qwuiblington 的 actually correct 1.14 texture backport。Minecraft 原版素材版权归 Mojang Studios，随包用于游戏内显示。
 
@@ -22,7 +25,7 @@ MIT 素材保留原始许可；CC BY-SA 4.0 素材再分发时需要署名并以
 
 | 资源包 | 作者 | 原因 |
 |---|---|---|
-| FFD Additional Resource Pack 1.1 (mc1.12.2) | xy177 | 未附许可文件 |
+| FFD Additional Resource Pack 1.2 (Minecraft 1.12.2) | xy177 | 未附许可文件 |
 | Modernity Adjunct 改版 | RuiXuqi 等 | LGPL-2.1，与整包 CC BY-SA 4.0 不兼容 |
 | Fabric Chests 材质 | anner | GPL-3.0，与整包 CC BY-SA 4.0 不兼容 |
 
