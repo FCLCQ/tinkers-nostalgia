@@ -30,7 +30,14 @@ Ship any change as a pre-release first. The body keeps only the change list and 
 SHA-256 `sha256 of the attachment`
 ````
 
-When more changes land in the same version that day, append an entry, re-upload the attachment and update the checksum to the new file. At the end of the day, promote the release from pre-release to Latest. Installation steps, the mod list and known limitations live in README and `docs/`, so they stay out of the release body.
+When more changes land in the same version that day, append an entry, re-upload the attachment and update the checksum to the new file. Installation steps, the mod list and known limitations live in README and `docs/`, so they stay out of the release body.
+
+A pre-release becomes Latest only when both conditions hold:
+
+- The baseline is the last Outlands build of that day. Outlands names builds by date and adds `-2`, `-3`, `-4` to later builds of the same day, so wait until the date has passed and confirm via `<release>` in `https://nexus.jsdu.cn/repository/top/outlands/outlands/maven-metadata.xml` that no further build was published that day.
+- The pack was tested on that Outlands build: the world loads, every mod loads, Tinkers' and resource pack content behave, and the log is free of errors.
+
+Keep the release as a pre-release until both hold.
 
 ## Not accepted
 
