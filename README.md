@@ -22,12 +22,12 @@
 
 ## 安装
 
-需要 Minecraft 1.12.2 与能够运行 [Outlands](https://github.com/Project-Outlands/Outlands) 的启动器。  
+需要能够运行 [Outlands](https://github.com/Project-Outlands/Outlands) 的启动器。  
 可用启动器见 [LAUNCHERS.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.md)。
 
 1. 从 [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 以下载地址与哈希列出 61 个模组，另外 5 个没有公开下载页的模组随包嵌入 `client-overrides/mods/`，合计 66 个；`client-overrides/` 还内含配置、脚本与资源包，根目录带 `LICENSE` 与中英文两份第三方声明。
 2. 导入后把实例版本切到 Outlands 2026.11.28-4。mrpack 的 `dependencies` 只能声明 `minecraft`，不会自动安装 Outlands。
-3. 手动搭建：新建 1.12.2 Outlands 实例，按 `mods-list.txt` 安装模组，把 `overrides/` 下的目录复制到实例根目录。
+3. 手动搭建：新建 Outlands 实例，按 `mods-list.txt` 安装模组，把 `overrides/` 下的目录复制到实例根目录。
 
 ## 本地打包
 
