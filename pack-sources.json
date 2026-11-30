@@ -683,6 +683,17 @@
    "downloads": [
     "https://edge.forgecdn.net/files/9871/109/Actinium-beta-0.1.1.jar"
    ]
+  },
+  {
+   "path": "mods/tconevo-1.12.2-1.1.10.jar",
+   "fileSize": 1385376,
+   "hashes": {
+    "sha1": "1f0dfdb2a1c34d97496dc3986a2b6970bdd120c1",
+    "sha512": "7015ea71bc1b8869470487107e34ad6412edb59a2d8ae54db8f7f21ac017f3c0b75e311d5a4f95b97efb1e9075f2e322abec3ab548c1d7db1abf84adaaa94d93"
+   },
+   "downloads": [
+    "https://edge.forgecdn.net/files/9867/095/tconevo-1.12.2-1.1.10.jar"
+   ]
   }
  ]
 }

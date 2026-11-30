@@ -24,7 +24,7 @@
 |---|---|---|
 | Tinkers' Antique | 2.13.0.210 | Tinkers' Antique core: tools, weapons and smeltery |
 | Antique Armory | 1.3.0 | Armor add-on with armor station and armor parts |
-| Tinkers' Evolution | 1.1.9 | Tinkers' Evolution with materials, traits and integrations |
+| Tinkers' Evolution | 1.1.10 | Tinkers' Evolution with materials, traits and integrations |
 | Tinkers Alloying Addon | 1.12.2-1.3.3-fix-1.0.1-beta | Alloy add-on adding new alloys and materials |
 | Tinkers' Tactical Toughness | 1.9.8 | Tactical add-on with new weapon types |
 | Tinkers Planner Antique | 1.2.0 | Planning UI for tools and materials |

@@ -26,7 +26,7 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 Requires Minecraft 1.12.2 and Outlands 2026.11.28-4.  
 Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
 
-1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 60 mods by URL and hash; the remaining 6 mods without a public download page are embedded under `client-overrides/mods/`, 66 in total. `client-overrides/` also holds the configuration, scripts and resource pack, and `LICENSE` plus both third-party notices sit at its root.
+1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 61 mods by URL and hash; the remaining 5 mods without a public download page are embedded under `client-overrides/mods/`, 66 in total. `client-overrides/` also holds the configuration, scripts and resource pack, and `LICENSE` plus both third-party notices sit at its root.
 2. Switch the instance to Outlands 2026.11.28-4 after import. An mrpack `dependencies` block can only declare `minecraft`, so Outlands is not installed automatically.
 3. Build manually: create a 1.12.2 Outlands 2026.11.28-4 instance, install every mod in `mods-list.txt`, then copy the directories under `overrides/` into the instance root.
 
@@ -49,7 +49,6 @@ The following mods have no directly downloadable CurseForge or Modrinth version.
 | Clear My Background | Clear GUI background | MIT |
 | TAIGARR | Tinkers alloying addon | GPL-3.0 |
 | Key Binding API shim | Key binding library, made for this pack | MIT |
-| Tinkers' Evolution fix | Tinkers' Evolution, patched for Outlands and Java 25 | MIT variant |
 
 ## Compatibility
 

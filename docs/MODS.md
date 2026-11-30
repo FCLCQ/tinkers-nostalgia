@@ -24,7 +24,7 @@
 |---|---|---|
 | Tinkers' Antique | 2.13.0.210 | 匠魂怀古本体，工具、武器与冶炼炉 |
 | Antique Armory | 1.3.0 | 盔甲扩展，盔甲装配台与护甲部件 |
-| Tinkers' Evolution | 1.1.9 | 匠魂进化，材料、词条与多模组集成 |
+| Tinkers' Evolution | 1.1.10 | 匠魂进化，材料、词条与多模组集成 |
 | Tinkers Alloying Addon | 1.12.2-1.3.3-fix-1.0.1-beta | 匠魂合金扩展，新增合金与材料 |
 | Tinkers' Tactical Toughness | 1.9.8 | 战术扩展，新增曲刃、长矛、盾牌等武器 |
 | Tinkers Planner Antique | 1.2.0 | 工具与材料规划界面 |

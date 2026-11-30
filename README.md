@@ -25,7 +25,7 @@
 需要 Minecraft 1.12.2 与 Outlands 2026.11.28-4。  
 可用启动器见 [LAUNCHERS.md](docs/LAUNCHERS.md)。
 
-1. 从 [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 以下载地址与哈希列出 60 个模组，另外 6 个没有公开下载页的模组随包嵌入 `client-overrides/mods/`，合计 66 个；`client-overrides/` 还内含配置、脚本与资源包，根目录带 `LICENSE` 与中英文两份第三方声明。
+1. 从 [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 以下载地址与哈希列出 61 个模组，另外 5 个没有公开下载页的模组随包嵌入 `client-overrides/mods/`，合计 66 个；`client-overrides/` 还内含配置、脚本与资源包，根目录带 `LICENSE` 与中英文两份第三方声明。
 2. 导入后把实例版本切到 Outlands 2026.11.28-4。mrpack 的 `dependencies` 只能声明 `minecraft`，不会自动安装 Outlands。
 3. 手动搭建：新建 1.12.2 Outlands 实例，按 `mods-list.txt` 安装模组，把 `overrides/` 下的目录复制到实例根目录。
 
@@ -48,7 +48,6 @@ python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 2
 | Clear My Background | 清除界面背景 | MIT |
 | TAIGARR | 匠魂合金扩展 | GPL-3.0 |
 | Key Binding API shim | 本包自制的按键绑定前置 | MIT |
-| Tinkers' Evolution 修复版 | 匠魂进化，按 Outlands 与 Java 25 修补 | MIT 变体 |
 
 ## 兼容性
 

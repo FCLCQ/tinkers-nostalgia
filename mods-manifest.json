@@ -536,13 +536,13 @@
    "sha256": "717835b931a27d53139a4a8340c1c0e2980b66a990cb3ee42b821389325d7cce"
   },
   {
-   "file": "tconevo-1.12.2-1.1.9.jar",
-   "size": 1384364,
+   "file": "tconevo-1.12.2-1.1.10.jar",
+   "size": 1385376,
    "modid": "tconevo",
-   "version": "1.1.9",
+   "version": "1.1.10",
    "title": "Tinkers' Evolution",
-   "sha1": "3514193ae369407b50af7cc13462348c8e0b52a3",
-   "sha256": "f19461b687676e51b432a811acf1ed95c486d4bf65760b450befbbf2366ff3d9"
+   "sha1": "1f0dfdb2a1c34d97496dc3986a2b6970bdd120c1",
+   "sha256": "7bccaa30980d055562ae2c2484003b433dfed17a8a581ac28f91348a8ff0cf14"
   },
   {
    "file": "tickmod-1.1.jar",
