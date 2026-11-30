@@ -43,7 +43,7 @@ groovyscript                     1.5.0                groovyscript-1.5.0.jar
 ironchest                        1.0.2                ironchest-netherite-1.12.2-1.0.2.jar
 ironchestfix                     1.0.0                ironchestfix-1.0.0.jar
 jei_area_fixer                   2.4.0                jei_area_fixer-2.4.0.jar
-justenoughmagiculture            1.12.2-1.2.2         justenoughmagiculture-1.12.2-1.2.2.jar
+justenoughmagiculture            1.12.2-1.3.0         justenoughmagiculture-1.12.2-1.2.2.jar
 key_binding_patch                1.3.3.3              key-binding-api-shim.jar
 libnine                          1.2.2                libnine-1.12.2-1.2.2.jar
 minieffects                      2.3.2                minieffects-2.3.2.jar

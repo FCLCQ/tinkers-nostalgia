@@ -13,9 +13,9 @@
 |---|---|---|---|
 | Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 | 2060 |
 | ModernityExtra (main, addition, fix subpacks) | RuiXuqi | MIT | 1490 |
-| Made for this pack: 35 Chinese translations and 9 ironchest textures | — | Ships with the pack | 44 |
+| Made for this pack: 34 Chinese translations and 9 ironchest textures | — | Ships with the pack | 43 |
 
-Reconciled path by path, all 3594 assets in the pack have a source and none is unattributed. Chinese entries left over from mods no longer in the pack (AtlasLib, Celeritas Dynamic Lights, Loliasm, WanionLib) have been removed.
+Reconciled path by path, all 3593 assets in the pack have a source and none is unattributed. Chinese entries left over from mods no longer in the pack (AtlasLib, Celeritas Dynamic Lights, Loliasm, WanionLib) have been removed.
 
 MIT assets keep their original license. CC BY-SA 4.0 assets require attribution and share-alike terms on redistribution. License texts are stored under `docs/licenses/`: `ModernityExtra-MIT.txt` and `Backport-Everything-CC-BY-SA-4.0.txt`. Part of Backport Everything comes from Qwuiblington's actually correct 1.14 texture backport. Vanilla Minecraft assets are copyright Mojang Studios and are distributed only for in-game display.
 

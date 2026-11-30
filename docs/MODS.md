@@ -105,3 +105,6 @@
 | TickRate Mod | 1.1 | 刻率控制 |
 | Cherished Worlds | 1.12.2-1.0.1 | 存档保护，防止误删世界 |
 
+## 说明
+
+`Just Enough Magiculture` 的 CurseForge 归档名为 `justenoughmagiculture-1.12.2-1.2.2.jar`，jar 内 `mcmod.info` 标注的版本是 `1.12.2-1.3.0`。本清单与 `mods-manifest.json` 按 jar 元数据记录，下载以 `pack-sources.json` 的地址与哈希为准。
