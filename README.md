@@ -7,7 +7,7 @@
 
 ## 模组清单
 
-完整分类清单见 [MODS.md](docs/MODS.md)，按加载器与前置、匠魂体系、向下移植、农业与食物、世界与冒险、界面与信息、视觉与音效、优化与修复、其他九类列出，每项包含版本与作用。
+完整分类清单见 [MODS.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.md)，按加载器与前置、匠魂体系、向下移植、农业与食物、世界与冒险、界面与信息、视觉与音效、优化与修复、其他九类列出，每项包含版本与作用。
 
 ## 仓库内容
 
@@ -17,13 +17,13 @@
 - `mods-list.txt`、`mods-manifest.json` 模组清单与哈希
 - `pack-sources.json` 模组的下载地址和哈希
 - `tools/build_pack.py` 打包脚本
-- 光影包不随仓库与分发包提供，Mellow 3.5 的来源与 SHA-1 见 [NOTICE.md](NOTICE.md)，许可原文在 `docs/licenses/Mellow-MIT.txt`
+- 光影包不随仓库与分发包提供，Mellow 3.5 的来源与 SHA-1 见 [NOTICE.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.md)，许可原文在 `docs/licenses/Mellow-MIT.txt`
 - [从 Cleanroom 迁移至 Outlands](https://github.com/users/FCLCQ/projects/1)
 
 ## 安装
 
 需要 Minecraft 1.12.2 与能够运行 Outlands 的启动器，Outlands 见 [Project-Outlands/Outlands](https://github.com/Project-Outlands/Outlands)。  
-可用启动器见 [LAUNCHERS.md](docs/LAUNCHERS.md)。
+可用启动器见 [LAUNCHERS.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.md)。
 
 1. 从 [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 以下载地址与哈希列出 61 个模组，另外 5 个没有公开下载页的模组随包嵌入 `client-overrides/mods/`，合计 66 个；`client-overrides/` 还内含配置、脚本与资源包，根目录带 `LICENSE` 与中英文两份第三方声明。
 2. 导入后把实例版本切到 Outlands 2026.11.28-4。mrpack 的 `dependencies` 只能声明 `minecraft`，不会自动安装 Outlands。
@@ -43,11 +43,11 @@ python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 2
 
 ## 参与
 
-问题反馈使用仓库的 issue 模板，附版本、日志与复现步骤；安全相关问题按 [SECURITY.md](.github/SECURITY.md) 私下报告；提交改动的流程与要求见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+问题反馈使用仓库的 issue 模板，附版本、日志与复现步骤；安全相关问题按 [SECURITY.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.md) 私下报告；提交改动的流程与要求见 [CONTRIBUTING.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md)。
 
 ## 许可
 
-作者编写的脚本、工具与文档采用 MIT 许可证，见 `LICENSE`。资源包采用 CC BY-SA 4.0，第三方材质来源与条款见 [NOTICE.md](NOTICE.md)。
+作者编写的脚本、工具与文档采用 MIT 许可证，见 `LICENSE`。资源包采用 CC BY-SA 4.0，第三方材质来源与条款见 [NOTICE.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.md)。
 
 整合包作者：枫川瑠初晴(FCLCQ)  
 开发协助：DeepSeek Harness  

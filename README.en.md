@@ -7,7 +7,7 @@ The pack replaces unmaintained or outdated mods with maintained branches and mod
 
 ## Mod list
 
-The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and libraries, Tinkers' Construct, backports, farming and food, world and adventure, interface and information, visuals and audio, optimization and fixes, and others, each with version and role.
+The full categorized list is in [MODS.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.en.md), covering loader and libraries, Tinkers' Construct, backports, farming and food, world and adventure, interface and information, visuals and audio, optimization and fixes, and others, each with version and role.
 
 ## Repository layout
 
@@ -17,14 +17,14 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 - `mods-list.txt`, `mods-manifest.json` mod list and hashes
 - `pack-sources.json` download URLs and hashes for the mods
 - `tools/build_pack.py` packaging script
-- The shader pack ships with neither the repository nor the archive; see [NOTICE.en.md](NOTICE.en.md) for the Mellow 3.5 source and SHA-1, license text in `docs/licenses/Mellow-MIT.txt`
+- The shader pack ships with neither the repository nor the archive; see [NOTICE.en.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.en.md) for the Mellow 3.5 source and SHA-1, license text in `docs/licenses/Mellow-MIT.txt`
 - Migration board from Cleanroom to Outlands:  
   [Cleanroom to Outlands](https://github.com/users/FCLCQ/projects/1)
 
 ## Installation
 
 Requires Minecraft 1.12.2 and a launcher able to run Outlands, see [Project-Outlands/Outlands](https://github.com/Project-Outlands/Outlands).  
-Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
+Supported launchers are listed in [LAUNCHERS.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.en.md).
 
 1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 61 mods by URL and hash; the remaining 5 mods without a public download page are embedded under `client-overrides/mods/`, 66 in total. `client-overrides/` also holds the configuration, scripts and resource pack, and `LICENSE` plus both third-party notices sit at its root.
 2. Switch the instance to Outlands 2026.11.28-4 after import. An mrpack `dependencies` block can only declare `minecraft`, so Outlands is not installed automatically.
@@ -44,11 +44,11 @@ Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the la
 
 ## Contributing
 
-Report problems through the repository issue templates with versions, logs and reproduction steps; report security issues privately as described in [SECURITY.md](.github/SECURITY.md); see [CONTRIBUTING.md](CONTRIBUTING.md) for the change workflow and requirements.
+Report problems through the repository issue templates with versions, logs and reproduction steps; report security issues privately as described in [SECURITY.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.md); see [CONTRIBUTING.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md) for the change workflow and requirements.
 
 ## License
 
-Scripts, tools and documentation written by the author are MIT licensed (see `LICENSE`). The resource pack is CC BY-SA 4.0; see [NOTICE.en.md](NOTICE.en.md) for third-party sources and terms.
+Scripts, tools and documentation written by the author are MIT licensed (see `LICENSE`). The resource pack is CC BY-SA 4.0; see [NOTICE.en.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.en.md) for third-party sources and terms.
 
 Pack author: Kaedegawaru Hatsuhare(KH)  
 Development assistance: DeepSeek Harness  
