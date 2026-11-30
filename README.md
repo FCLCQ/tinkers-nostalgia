@@ -22,7 +22,7 @@
 
 ## 安装
 
-需要 Minecraft 1.12.2 与 Outlands 2026.11.28-4。  
+需要 Minecraft 1.12.2 与能够运行 Outlands 的启动器，Outlands 见 [Project-Outlands/Outlands](https://github.com/Project-Outlands/Outlands)。  
 可用启动器见 [LAUNCHERS.md](docs/LAUNCHERS.md)。
 
 1. 从 [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) 下载 `.mrpack` 并导入启动器。`modrinth.index.json` 以下载地址与哈希列出 61 个模组，另外 5 个没有公开下载页的模组随包嵌入 `client-overrides/mods/`，合计 66 个；`client-overrides/` 还内含配置、脚本与资源包，根目录带 `LICENSE` 与中英文两份第三方声明。

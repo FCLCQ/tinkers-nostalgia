@@ -23,7 +23,7 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 
 ## Installation
 
-Requires Minecraft 1.12.2 and Outlands 2026.11.28-4.  
+Requires Minecraft 1.12.2 and a launcher able to run Outlands, see [Project-Outlands/Outlands](https://github.com/Project-Outlands/Outlands).  
 Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
 
 1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 61 mods by URL and hash; the remaining 5 mods without a public download page are embedded under `client-overrides/mods/`, 66 in total. `client-overrides/` also holds the configuration, scripts and resource pack, and `LICENSE` plus both third-party notices sit at its root.
