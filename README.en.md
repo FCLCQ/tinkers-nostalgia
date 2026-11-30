@@ -27,8 +27,8 @@ Requires a launcher able to run [Outlands](https://github.com/Project-Outlands/O
 Supported launchers are listed in [LAUNCHERS.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.en.md).
 
 1. Download the `.mrpack` from [Releases](https://github.com/FCLCQ/tinkers-nostalgia/releases) and import it in your launcher. `modrinth.index.json` lists 61 mods by URL and hash; the remaining 5 mods without a public download page are embedded under `client-overrides/mods/`, 66 in total. `client-overrides/` also holds the configuration, scripts and resource pack, and `LICENSE` plus both third-party notices sit at its root.
-2. Switch the instance to Outlands 2026.11.28-4 after import. An mrpack `dependencies` block can only declare `minecraft`, so Outlands is not installed automatically.
-3. Build manually: create an Outlands 2026.11.28-4 instance, install every mod in `mods-list.txt`, then copy the directories under `overrides/` into the instance root.
+2. Switch the instance to Outlands after import; the version is in `loaderVersion` in `mods-manifest.json`. An mrpack `dependencies` block can only declare `minecraft`, so Outlands is not installed automatically.
+3. Build manually: create an Outlands instance, install every mod in `mods-list.txt`, then copy the directories under `overrides/` into the instance root.
 
 ## Local packaging
 

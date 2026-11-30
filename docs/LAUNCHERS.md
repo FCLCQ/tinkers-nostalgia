@@ -2,7 +2,7 @@
 
 [English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.en.md)
 
-整合包使用自定义版本 JSON 与 Outlands 2026.11.28-4（Foundation 1.1.4），运行需要 Java 25 与 LWJGL3。启动器必须支持导入带 `libraries` 与 `mainClass` 的自定义版本、能够指定 Java 25 路径，并且可以关闭游戏文件完整性校验。
+整合包使用自定义版本 JSON 与 Outlands，运行需要 Java 25 与 LWJGL3。启动器必须支持导入带 `libraries` 与 `mainClass` 的自定义版本、能够指定 Java 25 路径，并且可以关闭游戏文件完整性校验。
 
 | 启动器 | 支持情况 | 说明 |
 |---|---|---|

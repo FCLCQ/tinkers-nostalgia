@@ -2,7 +2,7 @@
 
 [中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/LAUNCHERS.md)
 
-The pack uses a custom version JSON with Outlands 2026.11.28-4 (Foundation 1.1.4) and requires Java 25 and LWJGL3. A launcher must support importing a custom version with `libraries` and `mainClass`, selecting a Java 25 path, and disabling game file integrity checks.
+The pack uses a custom version JSON with Outlands and requires Java 25 and LWJGL3. A launcher must support importing a custom version with `libraries` and `mainClass`, selecting a Java 25 path, and disabling game file integrity checks.
 
 | Launcher | Support | Notes |
 |---|---|---|
