@@ -30,6 +30,8 @@ Ship any change as a pre-release first. The body keeps only the change list and 
 SHA-256 `sha256 of the attachment`
 ````
 
+The pack version follows Outlands' date-based naming: Outlands `2026.11.28-4` corresponds to pack `26.11.28`. Running at most one version ahead is allowed: when the last build of Outlands' current date has shipped and no build for the next day exists yet, the pack may publish that next version as a pre-release so the numbering stays continuous, for example `26.11.29` while Outlands sits on `2026.11.28-4`. Skipping two versions is not allowed, for example `26.11.30` at that point. Once the pack attracts enough attention to be pushed periodically, drop this early release and wait for the matching Outlands build.
+
 When more changes land in the same version that day, append an entry, re-upload the attachment and update the checksum to the new file. Installation steps, the mod list and known limitations live in README and `docs/`, so they stay out of the release body.
 
 A pre-release becomes Latest only when both conditions hold:
