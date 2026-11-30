@@ -7,13 +7,11 @@
 
 ## 包含来源
 
-| 资源包 | 作者 | 许可 | 条目 |
-|---|---|---|---|
-| Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 | 2060 |
-| ModernityExtra（main、addition、fix 子包） | RuiXuqi | MIT | 1490 |
-| 本包自制：34 份汉化补充与 9 张 ironchest 贴图 | — | 随本包 | 43 |
-
-按路径逐条对账，包内 3593 条素材全部有归属，没有来源不明的条目。不再随包的模组（AtlasLib、Celeritas Dynamic Lights、Loliasm、WanionLib）遗留的汉化条目已剔除。
+| 资源包 | 作者 | 许可 |
+|---|---|---|
+| Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 |
+| ModernityExtra（main、addition、fix 子包） | RuiXuqi | MIT |
+| 本包自制的汉化补充与 ironchest 贴图 | — | 随本包 |
 
 MIT 素材保留原始许可；CC BY-SA 4.0 素材再分发时需要署名并以相同方式共享。许可证原文存放在 `docs/licenses/`：`ModernityExtra-MIT.txt`、`Backport-Everything-CC-BY-SA-4.0.txt`。Backport Everything 的部分素材来自 Qwuiblington 的 actually correct 1.14 texture backport。Minecraft 原版素材版权归 Mojang Studios，随包用于游戏内显示。
 
@@ -44,7 +42,7 @@ Modernity-f3 3.10.3 采用 LGPL-3.0-only，与整包 CC BY-SA 4.0 不兼容，�
 | OreLib（Outlands 修复版） | 3.6.0.2-fix | MIT | https://github.com/FCLCQ/OreLib |
 | Key Binding API shim | 1.3.3.3 | MIT（本包自制，未使用 Key Binding Patch 代码） | 随包提供 |
 
-Clear My Background、Dynamic Surroundings、OreLib 与 TAIGARR 的许可见 `docs/licenses/` 下对应文件；TAIGARR 以 GPL-3.0 分发，对应源码可从 Gitee 仓库取得，jar 未修改。Tinkers' Evolution 自 1.1.10 起由上游发布于 CurseForge，分发包改为按下载地址引入、不再嵌入；许可为 MIT 变体（Good, not Evil），许可原文随上游项目提供。
+Clear My Background、Dynamic Surroundings、OreLib 与 TAIGARR 的许可见 `docs/licenses/` 下对应文件；TAIGARR 以 GPL-3.0 分发，对应源码可从 Gitee 仓库取得，jar 未修改。Tinkers' Evolution 由上游在 CurseForge 发布，按下载地址引入，许可为 MIT 变体（Good, not Evil），许可原文随上游项目提供。
 
 ## 光影包
 

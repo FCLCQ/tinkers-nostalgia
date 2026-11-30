@@ -9,13 +9,11 @@
 
 ## Included sources
 
-| Resource pack | Author | License | Entries |
-|---|---|---|---|
-| Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 | 2060 |
-| ModernityExtra (main, addition, fix subpacks) | RuiXuqi | MIT | 1490 |
-| Made for this pack: 34 Chinese translations and 9 ironchest textures | — | Ships with the pack | 43 |
-
-Reconciled path by path, all 3593 assets in the pack have a source and none is unattributed. Chinese entries left over from mods no longer in the pack (AtlasLib, Celeritas Dynamic Lights, Loliasm, WanionLib) have been removed.
+| Resource pack | Author | License |
+|---|---|---|
+| Backport Everything 1.12-1.12.2 v1.8 | samfortyseven | CC BY-SA 4.0 |
+| ModernityExtra (main, addition, fix subpacks) | RuiXuqi | MIT |
+| Chinese translations and ironchest textures made for this pack | — | Ships with the pack |
 
 MIT assets keep their original license. CC BY-SA 4.0 assets require attribution and share-alike terms on redistribution. License texts are stored under `docs/licenses/`: `ModernityExtra-MIT.txt` and `Backport-Everything-CC-BY-SA-4.0.txt`. Part of Backport Everything comes from Qwuiblington's actually correct 1.14 texture backport. Vanilla Minecraft assets are copyright Mojang Studios and are distributed only for in-game display.
 
@@ -51,4 +49,4 @@ The following mods are bundled as jars under `client-overrides/mods/`:
 | OreLib (Outlands fix) | 3.6.0.2-fix | MIT | https://github.com/FCLCQ/OreLib |
 | Key Binding API shim | 1.3.3.3 | MIT (built for this pack, no Key Binding Patch code) | shipped with the pack |
 
-License texts for Clear My Background, Dynamic Surroundings, OreLib and TAIGARR are in the matching files under `docs/licenses/`. TAIGARR is distributed under GPL-3.0; the corresponding source is available from its Gitee repository and the jar is unmodified. Tinkers' Evolution is published by upstream on CurseForge from 1.1.10 on, so the pack references it by download URL instead of embedding it; it is MIT-variant licensed (Good, not Evil) with the license text kept by the upstream project.
+License texts for Clear My Background, Dynamic Surroundings, OreLib and TAIGARR are in the matching files under `docs/licenses/`. TAIGARR is distributed under GPL-3.0; the corresponding source is available from its Gitee repository and the jar is unmodified. Tinkers' Evolution is published by upstream on CurseForge and referenced by download URL; it is MIT-variant licensed (Good, not Evil) with the license text kept by the upstream project.

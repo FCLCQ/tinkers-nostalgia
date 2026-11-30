@@ -107,4 +107,4 @@
 
 ## Note
 
-The CurseForge archive for `Just Enough Magiculture` is named `justenoughmagiculture-1.12.2-1.2.2.jar`, while its `mcmod.info` reports `1.12.2-1.3.0`. This list and `mods-manifest.json` record the metadata version; download by the URL and hash in `pack-sources.json`.
+The CurseForge archive for `Just Enough Magiculture` is named `justenoughmagiculture-1.12.2-1.2.2.jar` while its `mcmod.info` reports `1.12.2-1.3.0`; the two disagree.

@@ -11,7 +11,7 @@ The full categorized list is in [MODS.md](docs/MODS.en.md), covering loader and 
 
 ## Repository layout
 
-- `overrides/config/` mod configuration, 173 files taken from the instance (`splash.properties`, `shaders.properties` and `*.dat` caches excepted)
+- `overrides/config/` mod configuration, 173 files taken from the instance (caches and files generated at first launch excepted)
 - `overrides/groovy/` GroovyScript scripts
 - `overrides/resourcepacks/CNFullTextures-CC.zip` distributable merged pack; sources and licenses are in `CREDITS.txt` and `LICENSES/` inside the pack. The instance itself runs the untracked full pack `TNFulltextures.zip`
 - `mods-list.txt`, `mods-manifest.json` mod list and hashes
@@ -36,19 +36,7 @@ Supported launchers are listed in [LAUNCHERS.md](docs/LAUNCHERS.en.md).
 python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 26.11.28
 ```
 
-Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the launcher export; the internal name stays `[OTL]工匠怀古` while the file name is ASCII so it can be attached to a Release. Mods and the shader pack go into `files` in `modrinth.index.json`, with URLs and hashes from `pack-sources.json`; mods missing from that file are left out by default; add `--with-offline` to verify them against the manifest SHA-1 in the `--mods` directory and embed them under `client-overrides/mods/`. Configuration, scripts and resource packs come from git-tracked files only, so `splash.properties`, `shaders.properties`, `outlands_load_timings.dat` and `*.dat` caches stay out of the archive. Add `--format zip` for a plain archive. The archive places `LICENSE`, both language versions of the third-party notice and the license texts from `docs/licenses/` in the instance root and under `licenses/`.
-
-## Mods embedded in the archive
-
-The following mods have no directly downloadable CurseForge or Modrinth version. The build embeds them under `client-overrides/mods/` with `--with-offline` after checking them against the SHA-1 values in `mods-manifest.json`. All of their licenses permit redistribution; the license texts ship under `licenses/` in the archive.
-
-| Mod | Role | License |
-|---|---|---|
-| Dynamic Surroundings (Outlands rebuild) | Ambient sound | MIT |
-| OreLib (Outlands fix) | Library | MIT |
-| Clear My Background | Clear GUI background | MIT |
-| TAIGARR | Tinkers alloying addon | GPL-3.0 |
-| Key Binding API shim | Key binding library, made for this pack | MIT |
+Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the launcher export; the internal name stays `[OTL]工匠怀古` while the file name is ASCII so it can be attached to a Release. Mods and the shader pack go into `files` in `modrinth.index.json`, with URLs and hashes from `pack-sources.json`; mods missing from that file are left out by default; add `--with-offline` to verify them against the manifest SHA-1 in the `--mods` directory and embed them under `client-overrides/mods/`. Configuration, scripts and resource packs come from git-tracked files only, so `splash.properties`, `shaders.properties`, `outlands_load_timings.dat` and `*.dat` caches stay out of the archive. Add `--format zip` for a plain archive. The `licenses/` directory in the archive comes from `docs/licenses/`.
 
 ## Compatibility
 
