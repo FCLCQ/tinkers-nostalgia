@@ -51,7 +51,7 @@ modularui                        3.1.6                modularui-3.1.6.jar
 mousetweaks                      3.2.1                mousetweaks-1.12.2-3.2.1.jar
 neverenoughanimations            1.0.7                neverenoughanimations-1.0.7.jar
 nojbput                          1.2.0                nojbput-1.2.0.jar
-orelib                           3.6.0.2              orelib-forge-1.12.2-3.6.0.2-fix.jar
+orelib                           3.6.0.2              orelib-forge-1.12.2-3.6.0.2-fix-2.jar
 polymorph_legacy                 1.0.1                polymorph_legacy-1.0.1.jar
 pulsar                           0.6.2                pulsar-0.6.2.jar
 quickcraft                       2.4                  quickcraft-2.4-1.12.2.jar

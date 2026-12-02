@@ -482,13 +482,13 @@
    "sha256": "5efcfde3835e8e6fc193c78908b7da6efe62fbc18150f1268512493150c13a8b"
   },
   {
-   "file": "orelib-forge-1.12.2-3.6.0.2-fix.jar",
-   "size": 320532,
+   "file": "orelib-forge-1.12.2-3.6.0.2-fix-2.jar",
+   "size": 326301,
    "modid": "orelib",
    "version": "3.6.0.2",
    "title": "OreLib Support Mod",
-   "sha1": "d80a587b57cb704d47f711f43e5e923c07267e50",
-   "sha256": "b587a7f44891ef37b2022a661d272538a9d7cf007536aede66b5e4d710c78613"
+   "sha1": "e84cb8380276e4b853c57cedcb9dbbfadae63644",
+   "sha256": "94c33ac5bcee22534e53d0a8e2f2aac2ce795942353c465fbad8ab85ca2bed14"
   },
   {
    "file": "polymorph_legacy-1.0.1.jar",

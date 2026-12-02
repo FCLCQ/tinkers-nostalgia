@@ -39,7 +39,7 @@ Modernity-f3 3.10.3 采用 LGPL-3.0-only，与整包 CC BY-SA 4.0 不兼容，�
 | Clear My Background | 1.0.4-1.12.2 | MIT | https://github.com/RuiXuqi/ClearMyBackground |
 | Tinkers Alloying Addon Replant (TAIGARR) | beta-1.0.2 | GPL-3.0 | https://gitee.com/peter20050526/taigarr |
 | Dynamic Surroundings（Outlands 重建版） | 4.0.0 | MIT | https://github.com/FCLCQ/DynamicSurroundings |
-| OreLib（Outlands 修复版） | 3.6.0.2-fix | MIT | https://github.com/FCLCQ/OreLib |
+| OreLib（Outlands 修复版） | 3.6.0.2-fix-2 | MIT | https://github.com/FCLCQ/OreLib |
 | Key Binding API shim | 1.3.3.3 | MIT（本包自制，未使用 Key Binding Patch 代码） | 随包提供 |
 
 Clear My Background、Dynamic Surroundings、OreLib 与 TAIGARR 的许可见 `docs/licenses/` 下对应文件；TAIGARR 以 GPL-3.0 分发，对应源码可从 Gitee 仓库取得，jar 未修改。Tinkers' Evolution 由上游在 CurseForge 发布，按下载地址引入，许可为 MIT 变体（Good, not Evil），许可原文随上游项目提供。
