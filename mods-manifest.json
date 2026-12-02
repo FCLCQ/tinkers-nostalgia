@@ -554,13 +554,13 @@
    "sha256": "2a4cd65344b6f0b3308af98c0add71d81697e27f5fbfb8c265a2417a983845e6"
   },
   {
-   "file": "tinkers_sort-1.0.2.jar",
-   "size": 67552,
+   "file": "tinkers_sort-1.0.3.jar",
+   "size": 68276,
    "modid": "tinkers_sort",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "title": "Tinkers Sort",
-   "sha1": "040cdbac3b5a9e84c4f5f1e81a88916c2ecd19ce",
-   "sha256": "31541b6231b749548b3d47cfcfae3e55df9788001080a6ddf18cb451f71cec0d"
+   "sha1": "b939a0c51a9328237350f8f855f89a0751cd4900",
+   "sha256": "094bc9354443f1220ccfca68c79e3a38bd2665ba383a8e8431f3d87ecead477d"
   },
   {
    "file": "twilight-sparks-delight-1.1.0.jar",

@@ -607,14 +607,14 @@
    ]
   },
   {
-   "path": "mods/tinkers_sort-1.0.2.jar",
-   "fileSize": 67552,
+   "path": "mods/tinkers_sort-1.0.3.jar",
+   "fileSize": 68276,
    "hashes": {
-    "sha1": "040cdbac3b5a9e84c4f5f1e81a88916c2ecd19ce",
-    "sha512": "3ad61a61d4dff5c5eb201e6c9d1e27cb7efad6620143a14908d0144f63cd8bbb54a06f40b80d56ed119dc691aa7e119e36d7cd8ce8ab707fa5befbffbe982b68"
+    "sha1": "b939a0c51a9328237350f8f855f89a0751cd4900",
+    "sha512": "a18dcceadc34d6c800ab75cd65dc0b5478133fcbebe00eed87a13ee58567a0e6266c430577802a4d3eb26e4a001b66f647cb5ab4c01d9f37fc6b82be40415342"
    },
    "downloads": [
-    "https://edge.forgecdn.net/files/9316/755/tinkers_sort-1.0.2.jar"
+    "https://edge.forgecdn.net/files/9944/612/tinkers_sort-1.0.3.jar"
    ]
   },
   {

@@ -59,7 +59,7 @@ rgbchat                          2.1                  rgbchat-2.1.jar
 solwarly                         1.0.1                solwarly-1.12.2-1.0.1.jar
 tconevo                          1.1.10               tconevo-1.12.2-1.1.10.jar
 tickmod                          1.1                  tickmod-1.1.jar
-tinkers_sort                     1.0.2                tinkers_sort-1.0.2.jar
+tinkers_sort                     1.0.3                tinkers_sort-1.0.3.jar
 twilight_spark_delight           1.1.0                twilight-sparks-delight-1.1.0.jar
 twilightforest                   3.15.1               twilightforest-1.12.2-3.15.1.jar
 visuality                        1.1.0                visuality-1.1.0.jar
