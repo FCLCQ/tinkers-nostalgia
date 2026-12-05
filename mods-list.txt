@@ -32,7 +32,6 @@ celeritasleafculling             1.0.2                celeritasleafculling-1.0.2
 chat_heads                       0.1.3                chat_heads-0.1.3.jar
 cherishedworlds                  1.12.2-1.0.1         cherishedworlds-1.12.2-1.0.1.jar
 classicbar                       0.6.1                classicbar-0.6.1.jar
-clearmybackground                1.0.4-1.12.2         clearmybackground-1.0.4-1.12.2.jar
 datarium                         0.6.1                datarium-0.6.1.jar
 dsurround                        4.0.1                dynamicsurroundings-forge-1.12.2-4.0.1.jar
 ends_delight                     1.1.0                ends-delight-legacy-1.1.0.jar

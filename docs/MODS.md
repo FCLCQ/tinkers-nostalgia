@@ -2,7 +2,7 @@
 
 [English](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.en.md)
 
-共 66 个模组，加载器为 Outlands，版本取自 `mods-manifest.json` 与各 jar 元数据。
+共 65 个模组，加载器为 Outlands，版本取自 `mods-manifest.json` 与各 jar 元数据。
 
 ## 加载器与前置库
 
@@ -77,7 +77,6 @@
 | Mouse Tweaks Unofficial | 3.2.1 | 鼠标批量移动物品 |
 | Quick Craft | 3.1 | 快速合成与一键补货 |
 | No JB Put | 1.2.0 | 禁止把物品放入快捷栏 |
-| Clear My Background | 1.0.4-1.12.2 | 清除界面背景模糊 |
 | RGB Chat | 2.1 | 彩色聊天文本 |
 
 ## 视觉与音效

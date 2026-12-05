@@ -2,7 +2,7 @@
 
 [中文](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/MODS.md)
 
-66 mods on Outlands; versions come from `mods-manifest.json` and each jar.
+65 mods on Outlands; versions come from `mods-manifest.json` and each jar.
 
 ## Loader and prerequisites
 
@@ -77,7 +77,6 @@
 | Mouse Tweaks Unofficial | 3.2.1 | Mouse-based item moving tweaks |
 | Quick Craft | 3.1 | Quick crafting and restock |
 | No JB Put | 1.2.0 | Prevents putting items into the hotbar |
-| Clear My Background | 1.0.4-1.12.2 | Clears menu background blur |
 | RGB Chat | 2.1 | Colored chat text |
 
 ## Visuals and audio

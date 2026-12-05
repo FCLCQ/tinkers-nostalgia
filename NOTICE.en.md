@@ -43,8 +43,7 @@ The following mods are bundled as jars under `client-overrides/mods/`:
 
 | Mod | Version | License | Source |
 |---|---|---|---|
-| Clear My Background | 1.0.4-1.12.2 | MIT | https://github.com/RuiXuqi/ClearMyBackground |
 | Tinkers Alloying Addon Replant (TAIGARR) | beta-1.0.2 | GPL-3.0 | https://gitee.com/peter20050526/taigarr |
 | Key Binding API shim | 1.3.3.3 | MIT (built for this pack, no Key Binding Patch code) | shipped with the pack |
 
-License texts for Clear My Background and TAIGARR are in the matching files under `docs/licenses/`. TAIGARR is distributed under GPL-3.0; the corresponding source is available from its Gitee repository and the jar is unmodified. Dynamic Surroundings and OreLib are referenced by CurseForge download URL since their official releases. Tinkers' Evolution is published by upstream on CurseForge and referenced by download URL; it is MIT-variant licensed (Good, not Evil) with the license text kept by the upstream project.
+The license text for TAIGARR is `docs/licenses/TAIGARR-GPL-3.0.txt`. TAIGARR is distributed under GPL-3.0; the corresponding source is available from its Gitee repository and the jar is unmodified. Dynamic Surroundings and OreLib are referenced by CurseForge download URL since their official releases. Tinkers' Evolution is published by upstream on CurseForge and referenced by download URL; it is MIT-variant licensed (Good, not Evil) with the license text kept by the upstream project.
