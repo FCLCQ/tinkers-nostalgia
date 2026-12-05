@@ -379,17 +379,6 @@
    ]
   },
   {
-   "path": "mods/farmers-future-delight-1.6.1.jar",
-   "fileSize": 48680268,
-   "hashes": {
-    "sha1": "2bde6b6d201f3c69d3d1179d8c50be3d154c61d4",
-    "sha512": "9802322a3a411aa4385abec65ca7ef423c717a10a864cedac4aecc6c209aecd9bc90247b11d807efc44f3025a063b8110cb8e203c9e901a8386e272a0b0e209c"
-   },
-   "downloads": [
-    "https://edge.forgecdn.net/files/9678/659/farmers-future-delight-1.6.1.jar"
-   ]
-  },
-  {
    "path": "mods/fishtickfix-1.2.0+mc1-12-2-forge-14-23-5-2860.jar",
    "fileSize": 6613,
    "hashes": {
@@ -563,17 +552,6 @@
    ]
   },
   {
-   "path": "mods/quickcraft-2.4-1.12.2.jar",
-   "fileSize": 404058,
-   "hashes": {
-    "sha1": "e927b3cde9115cfdd72949e6aa625a4142741b5e",
-    "sha512": "b1b6c8c22987f5f0b593872d119f276f3a2b605a3241e554d7248572ad55f4d97363ea10be70d540bd59669b557bcff1c7aa6d1cf17020a6506ec1d9019f61d1"
-   },
-   "downloads": [
-    "https://edge.forgecdn.net/files/9487/510/quickcraft-2.4-1.12.2.jar"
-   ]
-  },
-  {
    "path": "mods/rgbchat-2.1.jar",
    "fileSize": 31371,
    "hashes": {
@@ -693,6 +671,50 @@
    },
    "downloads": [
     "https://edge.forgecdn.net/files/9867/095/tconevo-1.12.2-1.1.10.jar"
+   ]
+  },
+  {
+   "path": "mods/farmers-future-delight-1.7.2.jar",
+   "fileSize": 48701709,
+   "hashes": {
+    "sha1": "2b413ede3a3f3788932e8e5f6bf6b493a2153c66",
+    "sha512": "b22278336b8d3353ffdee1188eb2268a2055d64f9c05862182f8ea27609a5f44ce73c0705b7462b5a380b9e0583ef2aba5b30e330f1379c5eacafcf328ca92a9"
+   },
+   "downloads": [
+    "https://mediafilez.forgecdn.net/files/10030/963/farmers-future-delight-1.7.2.jar"
+   ]
+  },
+  {
+   "path": "mods/quickcraft-3.1-1.12.2.jar",
+   "fileSize": 425614,
+   "hashes": {
+    "sha1": "69b24f6fa5160ee1fcb14efb928fa84d06c55d59",
+    "sha512": "d1aacec4fa9362f5b3d608a2ecbf3fa51e32553ee3b34e983f789e9dceead7923d19e602578674259268b2dd62e906138b9cb6d20f05e15a00d13dadcc782fa6"
+   },
+   "downloads": [
+    "https://mediafilez.forgecdn.net/files/9980/111/quickcraft-3.1-1.12.2.jar"
+   ]
+  },
+  {
+   "path": "mods/dynamicsurroundings-forge-1.12.2-4.0.1.jar",
+   "fileSize": 18864099,
+   "hashes": {
+    "sha1": "42187c3f3b41f4020adb59a7597adf783b26e37c",
+    "sha512": "162921f6fa94bb38f55df22ed892f5fc34fb455589d3c243ae6e8a4c0ff386c8f515614add580245d13e3d07a5861efdc839e05a7a3a081c71e75e35fc860fca"
+   },
+   "downloads": [
+    "https://mediafilez.forgecdn.net/files/9973/888/dynamicsurroundings-forge-1.12.2-4.0.1.jar"
+   ]
+  },
+  {
+   "path": "mods/orelib-forge-1.12.2-3.6.0.2.jar",
+   "fileSize": 325462,
+   "hashes": {
+    "sha1": "192f4a91e8a21a8bf6211e8e84f699dc21ba9f83",
+    "sha512": "471dc2a97144e2275c91759dc9c954a4955f30c92af55645b659b3bd41ca4110d642edce1f35c8a2496d35830076862295e7decbfd168c1bf48be60ec6b4ab7e"
+   },
+   "downloads": [
+    "https://edge.forgecdn.net/files/9955/022/orelib-forge-1.12.2-3.6.0.2.jar"
    ]
   }
  ]

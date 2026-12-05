@@ -49,7 +49,7 @@
 | 模组 | 版本 | 作用 |
 |---|---|---|
 | Farmer's Delight Legacy | 1.2.0-beta3 | 农夫乐事，厨具、作物与料理 |
-| Farmer's Future Delight | 1.6.1 | 农夫乐事的未来风格扩展 |
+| Farmer's Future Delight | 1.7.2 | 农夫乐事的未来风格扩展 |
 | End's Delight Legacy | 1.1.0 | 末地主题的料理扩展 |
 | Twilight Delight Legacy | 1.5.0 | 暮色森林主题的料理扩展 |
 | Twilight Spark's Delight | 1.1.0 | 暮色森林料理的水生兼容 |
@@ -75,7 +75,7 @@
 | Advancement Locator | 1.3.0 | 进度与成就定位 |
 | Inventory Bogo Sorter | 1.6.4 | 背包整理与排序 |
 | Mouse Tweaks Unofficial | 3.2.1 | 鼠标批量移动物品 |
-| Quick Craft | 2.4 | 快速合成与一键补货 |
+| Quick Craft | 3.1 | 快速合成与一键补货 |
 | No JB Put | 1.2.0 | 禁止把物品放入快捷栏 |
 | Clear My Background | 1.0.4-1.12.2 | 清除界面背景模糊 |
 | RGB Chat | 2.1 | 彩色聊天文本 |
@@ -84,7 +84,7 @@
 
 | 模组 | 版本 | 作用 |
 |---|---|---|
-| Dynamic Surroundings | 4.0.0 | 动态环境，音效、天气与雾效 |
+| Dynamic Surroundings | 4.0.1 | 动态环境，音效、天气与雾效 |
 | Actinium | beta-0.1.0 | 现代渲染与着色器兼容层 |
 | Visuality: Reforged | 1.1.0 | 粒子效果补充 |
 | Mini Effects - Legacy Extended Life | 2.3.2 | 小图标状态效果 |

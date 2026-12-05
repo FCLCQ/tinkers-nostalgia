@@ -329,13 +329,13 @@
    "sha256": "09a5699c49d731a278564c808ac4c839593341554e3e1f88b0894641fdd8f6d6"
   },
   {
-   "file": "dynamicsurroundings-outlands-4.0.0.jar",
-   "size": 15137107,
+   "file": "dynamicsurroundings-forge-1.12.2-4.0.1.jar",
+   "size": 18864099,
    "modid": "dsurround",
-   "version": "4.0.0",
+   "version": "4.0.1",
    "title": "Dynamic Surroundings",
-   "sha1": "323ca391bb3bd984264702d66ed972a2a65ca4c4",
-   "sha256": "ee9e15123f1bd4d50e3b2cea571149e8909249ea5dae088198ab0212a60da6a2"
+   "sha1": "42187c3f3b41f4020adb59a7597adf783b26e37c",
+   "sha256": "19e7e9f62f2fcdb13c8d91a9c4d5826c62df34d18e05ba31c3c469db395cf637"
   },
   {
    "file": "ends-delight-legacy-1.1.0.jar",
@@ -347,13 +347,13 @@
    "sha256": "e9ecb921d402b1d494682ef962b2f0d8fb9afb98dfa8d49dccb3458ebe0dfd1d"
   },
   {
-   "file": "farmers-future-delight-1.6.1.jar",
-   "size": 48680268,
+   "file": "farmers-future-delight-1.7.2.jar",
+   "size": 48701709,
    "modid": "farmers_future_delight",
-   "version": "1.6.1",
+   "version": "1.7.2",
    "title": "Farmer's Future Delight",
-   "sha1": "2bde6b6d201f3c69d3d1179d8c50be3d154c61d4",
-   "sha256": "3e6c2681c4658adec806bc5f9386f4ec9d89a08de21cb6b8e6ea674383f9cac1"
+   "sha1": "2b413ede3a3f3788932e8e5f6bf6b493a2153c66",
+   "sha256": "210601bf1e6c159f0626846ec81e192598729ec307c3a589b9d2b231d86e7aeb"
   },
   {
    "file": "fishtickfix-1.2.0+mc1-12-2-forge-14-23-5-2860.jar",
@@ -482,13 +482,13 @@
    "sha256": "5efcfde3835e8e6fc193c78908b7da6efe62fbc18150f1268512493150c13a8b"
   },
   {
-   "file": "orelib-forge-1.12.2-3.6.0.2-fix-2.jar",
-   "size": 326301,
+   "file": "orelib-forge-1.12.2-3.6.0.2.jar",
+   "size": 325462,
    "modid": "orelib",
    "version": "3.6.0.2",
    "title": "OreLib Support Mod",
-   "sha1": "e84cb8380276e4b853c57cedcb9dbbfadae63644",
-   "sha256": "94c33ac5bcee22534e53d0a8e2f2aac2ce795942353c465fbad8ab85ca2bed14"
+   "sha1": "192f4a91e8a21a8bf6211e8e84f699dc21ba9f83",
+   "sha256": "9534e2c94bb28650e7dceaa635d865d53cb4109127b6718ab3f339ed0ed2c83f"
   },
   {
    "file": "polymorph_legacy-1.0.1.jar",
@@ -509,13 +509,13 @@
    "sha256": "472b3cb853d0e54b2dfbc71816bea11470a6c8f8a4b18a32cf897c8e84112707"
   },
   {
-   "file": "quickcraft-2.4-1.12.2.jar",
-   "size": 404058,
+   "file": "quickcraft-3.1-1.12.2.jar",
+   "size": 425614,
    "modid": "quickcraft",
-   "version": "2.4",
+   "version": "3.1",
    "title": "Quick Craft",
-   "sha1": "e927b3cde9115cfdd72949e6aa625a4142741b5e",
-   "sha256": "bd9a99db4cba92d3c7b1bc5ad83e98e26699f111ff6df59e08532d03b6eddbb4"
+   "sha1": "69b24f6fa5160ee1fcb14efb928fa84d06c55d59",
+   "sha256": "c9183dfc61edc332a0541e31755a9b820f613d6f6824df2a634c2b70ab39ff7a"
   },
   {
    "file": "rgbchat-2.1.jar",

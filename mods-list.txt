@@ -34,9 +34,9 @@ cherishedworlds                  1.12.2-1.0.1         cherishedworlds-1.12.2-1.0
 classicbar                       0.6.1                classicbar-0.6.1.jar
 clearmybackground                1.0.4-1.12.2         clearmybackground-1.0.4-1.12.2.jar
 datarium                         0.6.1                datarium-0.6.1.jar
-dsurround                        4.0.0                dynamicsurroundings-outlands-4.0.0.jar
+dsurround                        4.0.1                dynamicsurroundings-forge-1.12.2-4.0.1.jar
 ends_delight                     1.1.0                ends-delight-legacy-1.1.0.jar
-farmers_future_delight           1.6.1                farmers-future-delight-1.6.1.jar
+farmers_future_delight           1.7.2                farmers-future-delight-1.7.2.jar
 fishtickfix                      1.2.0+mc1-12-2-forge-14-23-5-2860 fishtickfix-1.2.0+mc1-12-2-forge-14-23-5-2860.jar
 gnetum                           1.4.3                gnetum-1.4.3.jar
 groovyscript                     1.5.0                groovyscript-1.5.0.jar
@@ -51,10 +51,10 @@ modularui                        3.1.6                modularui-3.1.6.jar
 mousetweaks                      3.2.1                mousetweaks-1.12.2-3.2.1.jar
 neverenoughanimations            1.0.7                neverenoughanimations-1.0.7.jar
 nojbput                          1.2.0                nojbput-1.2.0.jar
-orelib                           3.6.0.2              orelib-forge-1.12.2-3.6.0.2-fix-2.jar
+orelib                           3.6.0.2              orelib-forge-1.12.2-3.6.0.2.jar
 polymorph_legacy                 1.0.1                polymorph_legacy-1.0.1.jar
 pulsar                           0.6.2                pulsar-0.6.2.jar
-quickcraft                       2.4                  quickcraft-2.4-1.12.2.jar
+quickcraft                       3.1                  quickcraft-3.1-1.12.2.jar
 rgbchat                          2.1                  rgbchat-2.1.jar
 solwarly                         1.0.1                solwarly-1.12.2-1.0.1.jar
 tconevo                          1.1.10               tconevo-1.12.2-1.1.10.jar

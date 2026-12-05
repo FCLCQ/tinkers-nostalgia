@@ -2,7 +2,7 @@
   "enable_debug_tab": false,
   "quality": {
     "weather_quality": "FAST",
-    "leaves_quality": "FAST",
+    "leaves_quality": "FANCY",
     "enable_vignette": false,
     "circular_fog": false,
     "dynamic_fov": true,
@@ -24,6 +24,7 @@
     "gl_version": 0,
     "sdl_gpu_frames_in_flight": 2,
     "sdl_gpu_presenter_thread": true,
+    "sdl_gpu_initialize_fragment_outputs": false,
     "enable_memory_tracing": false,
     "use_advanced_staging_buffers": true,
     "disable_incompatible_mod_warnings": false,
@@ -33,9 +34,9 @@
     "use_model_renderer_display_lists": true,
     "use_fast_lit_item_rendering": true,
     "use_fast_lit_item_display_lists": true,
-    "use_instanced_weather": false,
+    "use_instanced_weather": true,
     "cpu_render_ahead_limit": 0,
-    "multi_draw_mode": "INDIRECT",
+    "multi_draw_mode": "DIRECT",
     "streaming_upload_strategy": "MAP_BUFFER_RANGE"
   },
   "performance": {
@@ -57,7 +58,7 @@
     "use_fast_block_renderer": true,
     "deferred_block_ids": [],
     "enable_entity_batching": true,
-    "enable_cube_instancing": false,
+    "enable_cube_instancing": true,
     "enable_entity_texture_atlas": true,
     "enable_entity_shadow_replay": true,
     "entity_shadow_replay_excluded_classes": [
@@ -99,16 +100,17 @@
     "unfocused_fps_limit": 10,
     "idle_fps_limit": 30,
     "idle_timeout_minutes": 5,
-    "limit_menu_frame_rate": true,
+    "limit_menu_frame_rate": false,
     "unfocused_volume": 100,
     "idle_volume": 100,
     "minimized_volume": 100
   },
   "performance_indicator": {
     "enabled": false,
-    "refresh_interval_millis": 500,
+    "refresh_interval_millis": 1000,
     "rows": [
-      "fps"
+      "fps",
+      "cpu"
     ]
   }
 }

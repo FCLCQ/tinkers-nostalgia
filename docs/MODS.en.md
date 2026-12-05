@@ -49,7 +49,7 @@
 | Mod | Version | Role |
 |---|---|---|
 | Farmer's Delight Legacy | 1.2.0-beta3 | Farmer's Delight cooking, crops and meals |
-| Farmer's Future Delight | 1.6.1 | Future-themed Farmer's Delight expansion |
+| Farmer's Future Delight | 1.7.2 | Future-themed Farmer's Delight expansion |
 | End's Delight Legacy | 1.1.0 | End-themed food expansion |
 | Twilight Delight Legacy | 1.5.0 | Twilight Forest themed food expansion |
 | Twilight Spark's Delight | 1.1.0 | Aquatic compatibility for Twilight Delight |
@@ -75,7 +75,7 @@
 | Advancement Locator | 1.3.0 | Advancement locator |
 | Inventory Bogo Sorter | 1.6.4 | Inventory sorting |
 | Mouse Tweaks Unofficial | 3.2.1 | Mouse-based item moving tweaks |
-| Quick Craft | 2.4 | Quick crafting and restock |
+| Quick Craft | 3.1 | Quick crafting and restock |
 | No JB Put | 1.2.0 | Prevents putting items into the hotbar |
 | Clear My Background | 1.0.4-1.12.2 | Clears menu background blur |
 | RGB Chat | 2.1 | Colored chat text |
