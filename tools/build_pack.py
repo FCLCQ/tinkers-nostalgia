@@ -23,7 +23,7 @@ OVERRIDES = os.path.join(ROOT, "overrides")
 PACK_DIRS = ("config", "groovy", "resourcepacks", "shaderpacks")
 
 # 首次启动自动重建的文件，不进入分发包。
-EXCLUDED_NAMES = {"splash.properties", "shaders.properties", "outlands_load_timings.dat"}
+EXCLUDED_NAMES = {"splash.properties", "shaders.properties", "outlands_load_timings.dat", "worldSettings.cfg"}
 EXCLUDED_SUFFIXES = (".dat",)
 
 
