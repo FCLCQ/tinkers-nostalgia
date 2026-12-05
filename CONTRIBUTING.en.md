@@ -30,7 +30,7 @@ Ship changes as a pre-release first, with only a change list and a checksum in t
 SHA-256 `sha256 of the attachment`
 ````
 
-When more changes land that day, append an entry, re-upload the attachment and update the checksum. The version follows Outlands' date-based naming (Outlands `2026.11.28-4` maps to `26.11.28`) and runs at most one version ahead. Promote to a release once the last build of the matching Outlands date is in use and tested; only then add installation steps, the content list and known limitations. Release notes are written for players: keep only conclusions they need. Do not include test devices, memory or timing numbers, internal tuning, or a record of retiring self-built artifacts; for upstream work, state that the fix landed upstream instead of linking the pull request.
+When more changes land that day, append an entry, re-upload the attachment and update the checksum. The version follows Outlands' date-based naming (Outlands `2026.11.28-4` maps to `26.11.28`) and runs at most one version ahead. Promote to a release once the last build of the matching Outlands date is in use and tested; only then add installation steps, the content list and known limitations.
 
 ## Not accepted
 
