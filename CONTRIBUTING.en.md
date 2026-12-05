@@ -32,14 +32,6 @@ SHA-256 `sha256 of the attachment`
 
 When more changes land that day, append an entry, re-upload the attachment and update the checksum. The version follows Outlands' date-based naming (Outlands `2026.11.28-4` maps to `26.11.28`) and runs at most one version ahead. Promote to a release once the last build of the matching Outlands date is in use and tested; only then add installation steps, the content list and known limitations. Release notes are written for players: keep only conclusions they need. Do not include test devices, memory or timing numbers, internal tuning, or a record of retiring self-built artifacts; for upstream work, state that the fix landed upstream instead of linking the pull request.
 
-## Repository boundary
-
-The repository is a public workspace: anything committed is visible to other players immediately. Decide what to keep by whether a reader needs it:
-
-- Keep: build data (`mods-manifest.json`, `pack-sources.json`, `mods-list.txt` and hashes), documentation players need (installation, mod list, sources and licenses, known limitations), packaging scripts and release metadata
-- Do not keep: absolute local paths, test device and hardware details, memory or timing numbers, personal save identifiers or account data, internal troubleshooting, records of retiring self-built artifacts, temporary backups and notes
-- When the line is unclear, ask whether another player needs it; if not, keep it off the repository. The same applies to commit messages and release notes
-
 ## Not accepted
 
 - Bulk formatting that only changes wording
