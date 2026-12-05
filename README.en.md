@@ -17,7 +17,7 @@ The full categorized list is in [MODS.md](https://github.com/FCLCQ/tinkers-nosta
 - `mods-list.txt`, `mods-manifest.json` mod list and hashes
 - `pack-sources.json` download URLs and hashes for the mods
 - `tools/build_pack.py` packaging script
-- The shader pack ships with neither the repository nor the archive; see [NOTICE.en.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.en.md) for the Mellow 3.5 source and SHA-1, license text in `docs/licenses/Mellow-MIT.txt`
+- `overrides/shaderpacks/` Mellow v3.5 shader pack, shipped with the archive; source and license are in [NOTICE.en.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.en.md)
 - Migration board from Cleanroom to Outlands:  
   [Cleanroom to Outlands](https://github.com/users/FCLCQ/projects/1)
 

@@ -35,7 +35,7 @@ Modernity-f3 3.10.3 is licensed LGPL-3.0-only, which is incompatible with the pa
 |---|---|---|
 | Mellow 3.5 | https://modrinth.com/shader/BUxf36AP | MIT |
 
-Mellow 3.5 ships with neither the repository nor the archive; download it from the address above and place it in `shaderpacks/`. SHA-1 `9c309a5170ae555990cf2adfde71c7ac755f560c` identifies that release; it is MIT-licensed, with the license text in `docs/licenses/Mellow-MIT.txt`. It is disabled by default; select it on the shaders page in video settings to enable it. Actinium provides the shader pipeline on the mod side.
+Mellow 3.5 ships with the repository and the archive (`overrides/shaderpacks/`). It is MIT-licensed, with the license text in `docs/licenses/Mellow-MIT.txt`. It is disabled by default; select it on the shaders page in video settings to enable it. Actinium provides the shader pipeline on the mod side.
 
 ## Mods embedded in the pack
 

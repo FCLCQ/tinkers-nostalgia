@@ -47,4 +47,4 @@ TAIGARR 的许可与源码见 `docs/licenses/TAIGARR-GPL-3.0.txt` 与 Gitee 仓�
 |---|---|---|
 | Mellow 3.5 | https://modrinth.com/shader/BUxf36AP | MIT |
 
-Mellow 3.5 不随仓库与分发包提供，请从上面的地址自行下载后放入 `shaderpacks/`；SHA-1 `9c309a5170ae555990cf2adfde71c7ac755f560c` 对应该版本，许可为 MIT，原文见 `docs/licenses/Mellow-MIT.txt`。默认不启用光影，在视频设置的着色器页面选择后生效；模组侧由 Actinium 提供着色器管线。
+Mellow 3.5 随仓库与分发包提供（`overrides/shaderpacks/`），许可为 MIT，原文见 `docs/licenses/Mellow-MIT.txt`。默认不启用光影，在视频设置的着色器页面选择后生效；模组侧由 Actinium 提供着色器管线。

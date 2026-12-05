@@ -17,7 +17,7 @@
 - `mods-list.txt`、`mods-manifest.json` 模组清单与哈希
 - `pack-sources.json` 模组的下载地址和哈希
 - `tools/build_pack.py` 打包脚本
-- 光影包不随仓库与分发包提供，Mellow 3.5 的来源与 SHA-1 见 [NOTICE.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.md)，许可原文在 `docs/licenses/Mellow-MIT.txt`
+- `overrides/shaderpacks/` Mellow v3.5 光影包，随分发包提供，来源与许可见 [NOTICE.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/NOTICE.md)
 - [从 Cleanroom 迁移至 Outlands](https://github.com/users/FCLCQ/projects/1)
 
 ## 安装
