@@ -43,7 +43,7 @@ python3 tools/build_pack.py --mods /path/to/instance/mods --out dist --version 2
 
 ## 参与
 
-已知问题见 [KNOWN-ISSUES.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/KNOWN-ISSUES.md)。问题反馈使用仓库的 issue 模板，附版本、日志与复现步骤；安全相关问题按 [SECURITY.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.md) 私下报告；提交改动的流程与要求见 [CONTRIBUTING.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md)。
+问题反馈使用仓库的 issue 模板，附版本、日志与复现步骤；安全相关问题按 [SECURITY.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.md) 私下报告；提交改动的流程与要求见 [CONTRIBUTING.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md)。
 
 ## 许可
 
