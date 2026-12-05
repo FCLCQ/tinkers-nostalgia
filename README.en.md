@@ -44,7 +44,7 @@ Produces `dist/TinkersNostalgia-<version>.mrpack` with the same layout as the la
 
 ## Contributing
 
-Report problems through the repository issue templates with versions, logs and reproduction steps; report security issues privately as described in [SECURITY.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.md); see [CONTRIBUTING.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md) for the change workflow and requirements.
+Known issues are listed in [KNOWN-ISSUES.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/docs/KNOWN-ISSUES.en.md). Report problems through the repository issue templates with versions, logs and reproduction steps; report security issues privately as described in [SECURITY.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/.github/SECURITY.md); see [CONTRIBUTING.md](https://github.com/FCLCQ/tinkers-nostalgia/blob/main/CONTRIBUTING.md) for the change workflow and requirements.
 
 ## License
 
