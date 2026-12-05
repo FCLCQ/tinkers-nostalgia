@@ -8,16 +8,7 @@
 
 移动端默认走 OpenGL 路线（`config/actinium-options.json` 的 `render_backend_sdl_gpu` 为 `false`）。SDL_GPU/Vulkan 后端的加载期内存峰值明显更高：实测在 Adreno 750、16 GB 内存的设备上，从启动到 4096×4096 纹理图集生成完成约 35 秒内 RSS 从 324 MB 升到 1,882 MB，图集上传后进程被系统终止。桌面端内存充足时不受影响。
 
-关闭 SDL_GPU 后，Actinium 的着色器管线在 MobileGlues 上仍会因帧缓冲不完整而整体停用：
-
-```
-[ActiniumShaders]: Failed to create shader rendering pipeline, disabling shaders!
-java.lang.IllegalStateException: Unexpected error while creating framebuffer: status=0x8CD7
-  (INCOMPLETE_MISSING_ATTACHMENT)
-  drawBuffer[0]: colortex1 format=RGB8_SNORM size=600x270
-```
-
-`RGB8_SNORM` 目标挂不上，光影效果因此不可用；地形与实体渲染正常。
+光影可正常加载，日志里是 `Deferring shaderpack load until world rendering begins`。偶发的例外出现在一次运行中：`RGB8_SNORM` 帧缓冲挂不上，Actinium 的着色器管线整体停用（`Failed to create shader rendering pipeline, disabling shaders!`，`status=0x8CD7 INCOMPLETE_MISSING_ATTACHMENT`，`colortex1 format=RGB8_SNORM size=600x270`），该次运行的光影效果因此缺失；之后的运行未复现。
 
 暮色森林的自定义着色器在 MobileGlues 下编译失败，涉及 `standard_texcoord.vert`、`camera_fixed.vert` 与若干片元着色器，仅影响该模组的特效。另有 Botania 与暮色森林的 `actinium_TexCoord`、`texCoord`、`center` 着色器输入未声明，同一来源。
 

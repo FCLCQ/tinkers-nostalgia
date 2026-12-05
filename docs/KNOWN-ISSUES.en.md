@@ -8,16 +8,7 @@ Every item below comes from an actual run log, ordered by reach.
 
 Mobile defaults to the OpenGL path (`render_backend_sdl_gpu` is `false` in `config/actinium-options.json`). The SDL_GPU/Vulkan backend peaks much higher while loading: on an Adreno 750 device with 16 GB RAM, RSS climbed from 324 MB to 1,882 MB in about 35 seconds between launch and the 4096x4096 texture atlas, and the process was killed by the system right after the atlas upload. Desktops with more memory are not affected.
 
-With SDL_GPU off, Actinium's shader pipeline still disables itself on MobileGlues because a framebuffer stays incomplete:
-
-```
-[ActiniumShaders]: Failed to create shader rendering pipeline, disabling shaders!
-java.lang.IllegalStateException: Unexpected error while creating framebuffer: status=0x8CD7
-  (INCOMPLETE_MISSING_ATTACHMENT)
-  drawBuffer[0]: colortex1 format=RGB8_SNORM size=600x270
-```
-
-The `RGB8_SNORM` attachment cannot be bound, so shader effects are unavailable; terrain and entity rendering are fine.
+Shaders load normally; the log shows `Deferring shaderpack load until world rendering begins`. The exception is intermittent: in one run the `RGB8_SNORM` framebuffer could not be attached, so Actinium disabled its shader pipeline entirely (`Failed to create shader rendering pipeline, disabling shaders!`, `status=0x8CD7 INCOMPLETE_MISSING_ATTACHMENT`, `colortex1 format=RGB8_SNORM size=600x270`) and that session ran without shader effects. Later runs did not reproduce it.
 
 Twilight Forest's custom shaders fail to compile on MobileGlues (`standard_texcoord.vert`, `camera_fixed.vert` and several fragment shaders), affecting only that mod's effects. Botania and Twilight Forest also report undeclared `actinium_TexCoord`, `texCoord` and `center` shader inputs from the same cause.
 
